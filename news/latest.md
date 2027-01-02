@@ -1,11 +1,12 @@
 # 直近14日の行政・社会の動き
 
-<!-- 自動生成: tools/news.py ／ 更新 2027-01-01 10:54 JST -->
+<!-- 自動生成: tools/news.py ／ 更新 2027-01-02 10:58 JST -->
 
-2026-12-18 以降 1842 件。日ごとの読み解きは news/daily/ を参照。
+2026-12-19 以降 1790 件。日ごとの読み解きは news/daily/ を参照。
 
-### 浄化療法・健康・医療（71件）
+### 浄化療法・健康・医療（58件）
 
+- 2027-01-02 〔社会〕 [平塚歯科医師会 多業種と連携強化で健康寿命延伸 萩原正明会長〈平塚市・大磯町・二宮町・中井町〉 - ｄメニューニュース](https://news.google.com/rss/articles/CBMie0FVX3lxTE9WUURIRUVyT3ZHc3pXODZoZXlESmc0bXo4WlNsWWRWdkRyb2k2Zjgydk5UOFdDdVgxWGtjOWNzTTBkWU9icmc0MGhPRHNGWUZkQmVmbGJVbjFMSThVRzM2NS1vbFoyZjZPOVJkWmtRRThUQ0toTk42SllwRdIBgAFBVV95cUxPUUtwMkdFMlh6RXdzQnlDV25mQnRQaHl5UzZQTDhOSUFibVlVTjh5dGJWcnZjOEdKaTFCV3ExYXRxaFdiM0xnbk11R3k0ME94N1pRNl9pQ295QVE1S3F0Nl85a1M3RExpUHA1aHBaRmtsNHpHUHV1clpsSVJNelRHZA?oc=5)
 - 2027-01-01 〔社会〕 [平塚歯科医師会 多業種と連携強化で健康寿命延伸 萩原正明会長 - タウンニュース](https://news.google.com/rss/articles/CBMiZEFVX3lxTE9fRy11SkcxSlZaZ3M0VUxnRWJYYjA3RGlvczVfTUQzbGRELUkxcVZhYWkzTjBGR09icG40ZDdZTzE3NHptTVRJNWpaaVI1SHdHVUF3aGdTc09zLTZYSkJtMDd5eUs?oc=5)
 - 2026-12-31 〔議会〕 [【府中市】お正月に親の変化に気づいたら 地域包括支援センターへ - 選挙ドットコム](https://news.google.com/rss/articles/CBMiX0FVX3lxTE1TZi1UbTVVdllhdmhUcm9XQTU0TzhQc0NGQlcxMm1rQVFDSTN4YkwybDZuZ3AtNEw5bHRtcEVBZTlpTXM3RUExeXFzcGtqWVB1SnpZaXNZeVhiSzA5Nktr?oc=5) ― 議会・議員
 - 2026-12-30 〔社会〕 [フォーカス＞道民意識調査 地域課題にＡＩ 道半ば 除雪判断の確率算出／高齢者フレイル予防 「未成熟」 自治体導入慎重 - 北海道新聞デジタル](https://news.google.com/rss/articles/CBMiWkFVX3lxTE5VZlhodmxrTWQzMVA5RmplUUE0OTJwU05uUnFzbThDWWlhaU5xakZFeXVpZ005dWloY1RSREJEcmhweUlCVkoyaVp2UzBHR3RxaUJRZHdJbVppZw?oc=5) ― まちづくり・地域共生
@@ -30,11 +31,12 @@
 - 2026-12-25 〔社会〕 [認知症カフェパークゴルフ輪 金目小との交流で表彰 居場所づくりに重点 - タウンニュース](https://news.google.com/rss/articles/CBMiZEFVX3lxTE9kZGVqM21uY05rc2N6Uzg3d3BoWVJPZ3cxMWNHMjQtS2Y3MU5oaS1XZjNOWmxHRV85MjVodkNrY3JIS1JuZVpXZ2dnQmRSLUx5cUpnNllIWFdRTXVtaG9HN0NUYTI?oc=5) ― まちづくり・地域共生
 - 2026-12-25 〔社会〕 [社会的処方・文化的処方EXPO、2027年3月21日に川崎で開催 - Dellows News](https://news.google.com/rss/articles/CBMiR0FVX3lxTE9XU2xYU3pzaUdhQWN6U0c5Tmw0dTBmUzFhczd2Rk50a1U0eXlWY243TGFCbklfWGNJNGdfUWZtcUZwWk9zZ1Z3?oc=5)
 - 2026-12-25 〔国〕 [学校保健安全法施行規則の一部を改正する省令案に関するパブリック・コメント（意見公募手続）の実施について](https://public-comment.e-gov.go.jp/servlet/Public?CLASSNAME=PCMMSTDETAIL&id=185001522&Mode=0) ― 美術文化・教育・まちづくり・地域共生
-- 2026-12-25 〔国〕 [最近の医科医療費（電算処理分）の動向 令和8年度8月号](https://www.mhlw.go.jp/topics/medias/ika_iryou/2026/08/)
-- ……ほか 46 件（news/db.jsonl）
+- ……ほか 33 件（news/db.jsonl）
 
-### 食・自然農法（42件）
+### 食・自然農法（37件）
 
+- 2027-01-01 〔国〕 [食育推進の要｢栄養教諭｣の役割～公益社団法人全国学校栄養士協議会 長島美保子 会長 - 教育家庭新聞社](https://news.google.com/rss/articles/CBMiXkFVX3lxTE03cVZkMVJ1WFNtUXpaQ05YS0pWZHViRVFmbW52djdfMG1uUHNQRzc1Y1oxMk1WWmc0ZFE1MER4NWstY0VGM1RGZERaVUNMTmVyZGRaUTNtU3lIYmhMamc?oc=5) ― 美術文化・教育
+- 2026-12-29 〔社会〕 [いなべ市内の「こども食堂」を応援しよう! - CAMPFIRE (キャンプファイヤー)](https://news.google.com/rss/articles/CBMiU0FVX3lxTE5HVDR0bnJzNVMtOXl1b0RrVmN0OFJPQmZBR0VTV0RjUkhXVUdjLW5Lb2RIMjhSQWpzZFFCWXgwc0ZkdllwNHBSOGRHcGNNSjF1Z3dV?oc=5) ― 美術文化・教育
 - 2026-12-28 〔国〕 [土から育む有機の産地づくりに向けた取り組み - 所沢市](https://news.google.com/rss/articles/CBMiqAFBVV95cUxOenRVTTl1M01HVEsydFVYQ3RUeHF4M2JYU2tIR1h4RmJybWh3YjdOX1dEQVFIdHJvaHVxSjAyUEhYU19iZ2tGZVMzd2poa05mMGE3MHE1NEE4RVhuSW9NU2VKVnRFcFFtVTVxa09pU0tBWFc5ZDRFR29vZzVnX3lqdXhTX09jWVNjWDVvZ1pNZnZWUkRWU1doYWRZVjYzdWJEYlk4dTkxNXg?oc=5)
 - 2026-12-27 〔議会〕 [📖実績四コマ「給食費無償化」 - 選挙ドットコム](https://news.google.com/rss/articles/CBMiX0FVX3lxTE52MmstS0t0MTU0ZmNIU2xWUVljYmZ5eTcxZ29UY0NJVDBuTF9uY0lhZy1mWmprR3Y5c3hlYzgtMUI5TEVUdWVPZ1pOMGEwSzNpSWxiSEs1dWpkS0cwYnhB?oc=5) ― 議会・議員
 - 2026-12-26 〔国〕 [食育推進や減塩メニュー開発 宮崎市食改協が南・賀屋賞受賞 - 宮崎日日新聞](https://news.google.com/rss/articles/CBMiaEFVX3lxTE83ODk2SUxvTWJRY2FPbEVYSUxhVlpMclhzZXBIOE0zdE1hN2JUaklsd0Rxb0pkRUdZYlRVcVVOYTBxTk04aHg3a2s5aXpheTY2eXAzMjVJU2Fob3lERThKakJfTGQ1clQz?oc=5)
@@ -48,6 +50,7 @@
 - 2026-12-25 〔国〕 [日本農林規格等に関する法律に基づく認証品質取扱業者である株式会社中東に対する集成材及び直交集成板の格付の表示の除去又は抹消について](https://www.maff.go.jp/j/press/shokuhin/ninsyo/261225_1.html)
 - 2026-12-25 〔国〕 [セグロウリミバエの緊急防除に関する省令及び告示の一部改正案についての意見・情報の募集について](https://public-comment.e-gov.go.jp/servlet/Public?CLASSNAME=PCMMSTDETAIL&id=550004456&Mode=0)
 - 2026-12-25 〔国〕 [「農業協同組合法施行規則の一部を改正する省令案」、「農業協同組合法施行規程の全部を改正する告示案」及び「共済事業向けの総合的な監督指針」の一部改正（案）についての意見・情報の募集について](https://public-comment.e-gov.go.jp/servlet/Public?CLASSNAME=PCMMSTDETAIL&id=550004457&Mode=0)
+- 2026-12-25 〔国〕 [食育関連資料 - 福島市公式ホームページ](https://news.google.com/rss/articles/CBMidEFVX3lxTE04R2tVaU10Y1N3LXk4MjNCc25XVWUwVXlKbjVnNmRnOW1ZUVVhQW5IdzlvR1hzMGNVR1lVZHpSeEtqam9qcEplc2lJTmZ6V1pjMGtJalhZY2ZyZzZzQ3AtS3E3clZfbl9KLWxJNHJsSlNFT2Nl?oc=5)
 - 2026-12-24 〔国〕 [第2回「農林水産省地域計画推進本部」の開催について](https://www.maff.go.jp/j/press/keiei/seisaku/261224.html)
 - 2026-12-24 〔国〕 [「食の安全安心と食育推進計画（第5次）案」及び「食の安全安心と食育に関する条例改正案」について県民の皆さんのご意見・ご提案を募集しています - 兵庫県](https://news.google.com/rss/articles/CBMiW0FVX3lxTE9HWTlVcXhPZkVBNkRtNVJvT2JqOGlialp5U0NObWxUYzFobXd5N3dQbzlHRGFGaVhnZGFCdkxTckxJV1EzSGF3cVVxZHV6Z2s3YURqUUdjZDl6anM?oc=5)
 - 2026-12-24 〔社会〕 [あなたの支援で札幌の子どもたちが「まんぷく」になれる地域食堂を再建 - クラウドファンディング - READYFOR](https://news.google.com/rss/articles/CBMiT0FVX3lxTE9sNWtxeGNjRlFNTW5icW9jWUFtUExHTUd4c19vYlBXbkpXb3o1OGFmYUZYNHV4SFVDcEVCb3F4ZWFnNXZXSGQ0a29Ecm5KdlU?oc=5) ― 美術文化・教育
@@ -57,21 +60,22 @@
 - 2026-12-23 〔社会〕 [地域の交流と食事を楽しむ 市内の地域食堂情報 - 相馬市ホームページ](https://news.google.com/rss/articles/CBMinwFBVV95cUxPUjNlVmtKZGdNQU5tWVp3bzRxVlJfUVdMX3h0RnQ4X013dTZGUGJfWGlTVkVTd1UyR3YtS1c0QmtiUGlmOWR0SGc5TWNfVWlCQU0wZ3pyTFJWLWlGMUEtS3N1M2ZOWjhFT0ZpUkRDZk5YMlliS3BPZ1lLTVRYUXNZUG4yQ21zNEloLVg4cTYzSzdYV1k1SlNaTFhHZUg3emM?oc=5)
 - 2026-12-23 〔国〕 [西区食育推進会議 - 横浜市](https://news.google.com/rss/articles/CBMisgFBVV95cUxQUnpfejR6TFNBbUhqUFpldUFzYmFaYzFfcEpLdVExd1RzaVBCeGF6dGRtR0ZVRXlxWExPU2RkUWZzZGhDWkNNblJUTVZsS0JtT2RKVDlyU3V3R0pTMEdoMXBIUzJpQUhlXzJ4Y2M0QTdxRmJSMHFMeGctczVwVVB4YUVPZHp0ZDlmemRnUTlURTZuQ0RCRk9kVUpKUkc0a0d3NzFrOU1OQTkxNEdqOHJIQzlB?oc=5) ― 広島
 - 2026-12-23 〔国〕 [米穀の出荷販売事業者が遵守すべき事項を定める省令及び米穀等の取引等に係る情報の記録に関する省令の一部を改正する省令案についての意見・情報の募集について](https://public-comment.e-gov.go.jp/servlet/Public?CLASSNAME=PCMMSTDETAIL&id=550004455&Mode=0)
-- 2026-12-23 〔国〕 [「食の安全安心と食育推進計画（第5次）案」及び「食の安全安心と食育に関する条例改正案」のパブリック・コメントの実施 - 兵庫県](https://news.google.com/rss/articles/CBMiW0FVX3lxTE94X3hqcWx5RDZydFE1bVRndkx3ckZVRWlkeFJDTFlpNDU2NGItU284RnBGRWZQX09kZkxzM0I3TkRfY19hTk1aMmpfY2Q1QjY1NVJuZDVONWQ5SmM?oc=5)
-- 2026-12-23 〔国〕 [［論説］有機農業の拡大 顔の見える関係構築を - 日本農業新聞](https://news.google.com/rss/articles/CBMiW0FVX3lxTE1IaEhHeVljTzEzZENUdnQ0RHpqeVhhTk1vOUhQZWZrekN6dHJoc0lJRnI3bjNvRDJ4WTE1eUZFeHBIcFN3bTFFNVcyNGVwMUZrcFNFX08tRHdPZVU?oc=5)
-- 2026-12-22 〔国〕 [ながい食育通信vol.15～第2回『食育推進ポスター(絵画)コンクール』受賞者発表～ - 長井市ホームページ](https://news.google.com/rss/articles/CBMiekFVX3lxTE55SWM4WmlvWjAtcEotaEJ5NWZUOUo5UklnRzllSEZfTHRLNXdPTmJqa3ZCQkFkX0lqTHY5Ukh2Q3VMY19JUGgzdnhtbEpzbDBMWkFETFNtb01lU0NOZktCdUJXN2hVYTBCV0l1UDhBUlJ2QkdLS002b2p3?oc=5)
-- ……ほか 17 件（news/db.jsonl）
+- ……ほか 12 件（news/db.jsonl）
 
-### 美術文化・教育（113件）
+### 美術文化・教育（106件）
 
+- 2027-01-02 〔議会〕 [（府中市 中学校 内申点）府中市内の公立中学校の内申点（評点）に学校間の格差はあるのか？（府中市議会議員 ゆうきりょう） - www.r-yuuki.jp](https://news.google.com/rss/articles/CBMiTkFVX3lxTFBoYXRZaWt0MkhlNG1aOXp2X25WZFRvNWtKOEw0VThHS3k2Y19xZWJhd20yYmItbEhTTDItZUEwOWZvaGZSUkxGb0dHR3oyZw?oc=5) ― 議会・議員
 - 2027-01-01 〔国〕 [中学校部活動の地域移行に立ちはだかる「人材の壁」 福井県内、市町ごとにばらつきも - 福井新聞社](https://news.google.com/rss/articles/CBMiXkFVX3lxTE5JOGw1M3VGdXlMMm9iakE0V3FWdnNuNTRiSzZqM3U2NVFiMkxiT1ZDaEcxZ0xORkR2dDU5bmZBLTd4VjI1RVhjZ2Fyd3hkMHdWMWFjVkdRVU1kRHlsR0E?oc=5)
-- 2026-12-31 〔国〕 [部活動地域展開で南佐久郡6町村が連携 交通費や指導者手当の支援を計画 - 信濃毎日新聞デジタル](https://news.google.com/rss/articles/CBMicEFVX3lxTE9NSEJQY0FCeWoxWHlnSEJJenZzZXBIVVlpUV9kQTdWandRdGllUlFzazMxQ2JGRkdmYnBvOERqN253OWVaWEoxOTdRb1BxeUZlTUY2dldDa1dGWTVqVjJkXzZSWUdST2Y2bFozOE9KVWk?oc=5)
+- 2027-01-01 〔国〕 [食育推進の要｢栄養教諭｣の役割～公益社団法人全国学校栄養士協議会 長島美保子 会長 - 教育家庭新聞社](https://news.google.com/rss/articles/CBMiXkFVX3lxTE03cVZkMVJ1WFNtUXpaQ05YS0pWZHViRVFmbW52djdfMG1uUHNQRzc1Y1oxMk1WWmc0ZFE1MER4NWstY0VGM1RGZERaVUNMTmVyZGRaUTNtU3lIYmhMamc?oc=5) ― 食・自然農法
+- 2027-01-01 〔議会〕 [【府中市】屋根裏から7,000枚のお札 郷土の森博物館で1月23日から特別展 - 選挙ドットコム](https://news.google.com/rss/articles/CBMiX0FVX3lxTFBTNnR1S2hqVl80c3VEc3hKbW1lc2lYRU5RM3p1ZDhXbmdCNXFwUDFLY2JpMi1oWm8zeDRxZ2FvQWlWQU5ZSEhmT0ZGODRkbGdfdHdFQVh3UVFHY0xtQUNn?oc=5) ― 議会・議員
 - 2026-12-31 〔議会〕 [【府中市】新しい図書館「ふるさと文庫」1月4日開館 3日間の子ども向け催しも - 選挙ドットコム](https://news.google.com/rss/articles/CBMiX0FVX3lxTE10QVhWYjI1RExyQzM3SVp1UlZQU2NKZzhjTnhacEdvZ2EzS1p3SFd3OEhSUGdDUndLSVJRYnFBcUI1cG9XYmpTLTJzNi1fM18zc3dpTkdfcGprRW80UXpv?oc=5) ― 議会・議員
+- 2026-12-31 〔国〕 [部活動地域展開で南佐久郡6町村が連携 交通費や指導者手当の支援を計画 - 信濃毎日新聞デジタル](https://news.google.com/rss/articles/CBMicEFVX3lxTE9NSEJQY0FCeWoxWHlnSEJJenZzZXBIVVlpUV9kQTdWandRdGllUlFzazMxQ2JGRkdmYnBvOERqN253OWVaWEoxOTdRb1BxeUZlTUY2dldDa1dGWTVqVjJkXzZSWUdST2Y2bFozOE9KVWk?oc=5)
 - 2026-12-31 〔議会〕 [【府中市】2027年1月から変わること 給与と年金の天引き、こどもNISA、新庁舎 - 選挙ドットコム](https://news.google.com/rss/articles/CBMiX0FVX3lxTE0zeVVOTWRFdGtvYXM3VDVkZEFPRzd5WGFhYWNMOHg0QnFHTDlwMElYS2JZenU1MmxZQVZNbFU3eURUblAwYUtxMk83RjA1N0luaDl5MFBOSDFGVzZIc2gw?oc=5) ― 議会・議員
 - 2026-12-30 〔国〕 [海部郡３町、休日の中学部活動を地域展開 １月から一部種目、広域連携は県内初 - 徳島新聞デジタル](https://news.google.com/rss/articles/CBMiVkFVX3lxTE0wWHpfWFExYlV5VElUOFFIOThuYk1WODJLSndMcUx5VmlZX2FOT0lnR1JNaFphVmREVHFDQlkzVEdTM1h2N2dXRkNEcFNvUkZDQXFKMndR?oc=5)
 - 2026-12-30 〔議会〕 [【府中市】子どものゲーム課金 スマホを渡す前に確認を - 選挙ドットコム](https://news.google.com/rss/articles/CBMiX0FVX3lxTFA1WHBwMHI0RjhrVGVMdlAzZGVwdGhSZVlYRzFzdGU5RHJmYy1SdVJ6c00zYl9IOTcxTTBhbnpUdUdCYXhYRUFqM1BLR2RvdWtabVJ6LVZGaHhHbVk1RHVv?oc=5) ― 議会・議員
 - 2026-12-30 〔議会〕 [【府中市】学校がつらい子どもの相談先と、学びの場 - 選挙ドットコム](https://news.google.com/rss/articles/CBMiX0FVX3lxTFBPRHB0MGtDb21DR2RFbzZaREJUS1NvdHBicExUeDg0Wk1oeEwwSEsxOGJ2MXcxR3d3Rjh2cUJGQ0Nmc0F5N21LNFloVENhOWJLUUlMSUprNWx6bUNEVy1N?oc=5) ― 議会・議員
 - 2026-12-29 〔国〕 [海部郡３町、休日の部活動を地域展開 １月から一部種目、広域連携は県内初 - 徳島新聞デジタル](https://news.google.com/rss/articles/CBMiVkFVX3lxTE0wWHpfWFExYlV5VElUOFFIOThuYk1WODJLSndMcUx5VmlZX2FOT0lnR1JNaFphVmREVHFDQlkzVEdTM1h2N2dXRkNEcFNvUkZDQXFKMndR?oc=5)
+- 2026-12-29 〔社会〕 [いなべ市内の「こども食堂」を応援しよう! - CAMPFIRE (キャンプファイヤー)](https://news.google.com/rss/articles/CBMiU0FVX3lxTE5HVDR0bnJzNVMtOXl1b0RrVmN0OFJPQmZBR0VTV0RjUkhXVUdjLW5Lb2RIMjhSQWpzZFFCWXgwc0ZkdllwNHBSOGRHcGNNSjF1Z3dV?oc=5) ― 食・自然農法
 - 2026-12-28 〔国〕 [文部科学省総合教育政策局日本語教育課任期付職員（専門職）の募集について](https://www.mext.go.jp/b_menu/saiyou/sonota/1422427_00030.htm)
 - 2026-12-28 〔国〕 [高等専門学校の機能強化に関する検討会（第7回）議事録](https://www.mext.go.jp/b_menu/shingi/chousa/koutou/136/gijiroku/mext_00006.html)
 - 2026-12-27 〔議会〕 [親子で星空を。ベビープラネタリウム（1月10日）、府中市郷土の森博物館 - 公明党](https://news.google.com/rss/articles/CBMihAFBVV95cUxQSm1HSDZ6ZFl2YmZ5cXRBeWo4X1NpX0hWOWRhRlg2U0RaNWlkX1h0OVVyQk9Tdm5vbFZlNTZ3VmJhd2NZWmJOYU5wUUxLOTdQTDhwVjZNdFpWYnZZM1U1SWN6QTJjczZ1UFp0OFFkMklxWWZDV1ktb2xvZV82WEVCaGljdUQ?oc=5) ― 議会・議員
@@ -85,17 +89,13 @@
 - 2026-12-26 〔議会〕 [本日施行「こども性暴力防止法」｜子どもたちが安心して学べる環境を守るため、現場の運用を注視します - 公明党](https://news.google.com/rss/articles/CBMikAFBVV95cUxPUEN3NzdyMm1zYXhqa2k5Zmw4WmxzTktPSHlSa3VJMzVUS0dRUkRURXQ3TnZBS2EzV0hrVUE5V00yamYtT2I1NF9ybVRSWUxER2ZZMnRDZ1dpX21xLS14bWg3X1E3TnRfUWprT3RTZHpCTzY2S1ZrczJ6MUlUaFBvcDFmTUs0U1k4Y183TTMtQms?oc=5) ― 議会・議員
 - 2026-12-25 〔国〕 [公立学校の学校医、学校歯科医及び学校薬剤師の公務災害補償に関する法律の一部を改正する法律](https://www.mext.go.jp/b_menu/houan/kakutei/detail/mext_00007.html)
 - 2026-12-25 〔国〕 [令和9年3月高等学校等卒業予定者の就職内定状況（令和8年10月末現在）に関する調査について](https://www.mext.go.jp/b_menu/toukei/chousa01/kousotsu/kekka/k_detail/mext_00045.html)
-- 2026-12-25 〔国〕 [こども性暴力防止法が施行 スポーツ界が求められる対応は - 朝日新聞](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5seFZzcFFBX1otNXRwQ2VOVlRyRW8zQS1lNGJCdnBmRXlFdldmazBYUFRIX0hNSjBYSGFkaXFod1NvcGs1Y2JBS0FBLXhSR3NzMHgxMFZtakxkOHFaeHJ6R3d6MUg4YkU?oc=5)
-- 2026-12-25 〔国〕 [公立中の部活動改革に148億円 予算案、職場の運動機会確保支援 - Infoseek](https://news.google.com/rss/articles/CBMib0FVX3lxTE05aFkwckZNMHNyVHRMemJnem02RW5LOWF5VGR6ckp0aG9LQVZhN3NnSkZIeFp5bUtZWkR3V2FaRXlNNFBqMmUzb2s0UnFmeWg1X3F6emFBc0RvbTZuY1VDeWFjdFh2MEV5N0dBYk5Ub9IBdEFVX3lxTE5uWEl3SVFic3h1dmJhdlFMNlN5NnVpUUhQV1pnTVBVS3VLYU1SVDJjMXZPNXRxOENhbl9LRG5TakpjdkhVdURyQUdZVDl1bEZJcTc5ZmxocHNSandRb2VRTUpCaHlFamVfTDU1VktHLUVhckdL?oc=5)
-- 2026-12-25 〔国〕 [「教育情報セキュリティポリシーに関するガイドライン」（改訂案）に関する意見募集の実施について](https://public-comment.e-gov.go.jp/servlet/Public?CLASSNAME=PCMMSTDETAIL&id=185001521&Mode=0)
-- 2026-12-25 〔社会〕 [世代を超え交流 「地域子ども食堂 なないろ」初開催【日高】 - 北海道ニュースリンク](https://news.google.com/rss/articles/CBMiTEFVX3lxTE0wUTVPTVp4SFZVTTNPaTNSMnNYbzR2MDJQN2VBcGZta3g1d3oxWldsbENaeDBQTjZVNkV0OVBnRThjYmNUVTNPdmY2RDY?oc=5)
-- ……ほか 88 件（news/db.jsonl）
+- ……ほか 81 件（news/db.jsonl）
 
-### まちづくり・地域共生（68件）
+### まちづくり・地域共生（62件）
 
 - 2027-01-01 〔国〕 [大松八尾市長インタビュー〉身寄りない人支える新モデル 社協、法人の協力で（福祉新聞WEB - Yahoo!ニュース](https://news.google.com/rss/articles/CBMif0FVX3lxTE5fUVVRY1VxeXluVmQtVVNyaGxGV3FhLUp0NVl0VnZtaWZkM2lXZ0FZRzBqdW16MDJVSGpKakRCTDR0NGlGLU5mYXdadTY0TFlBRktXckR1eERrYmtPdFctLVVRV2R5YWx3dkdLSF90NmtUaHNBd3l5aGwwQjRiblE?oc=5)
-- 2026-12-31 〔社会〕 [おせち「とってもうれしい」 三沢市社協、独り暮らしのお年寄りに善意届け - デーリー東北](https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBxaDcyX0MwMmtEM0EwN3hleHJYRjZfek5zOHRaazg2QmdGWENVM0hvQ2oxRlRaQlZXNzRWOVI5dmExenhtaENwV3UyLXJQclNad2V0NkowR2NtSERsR2tvNjU2YTJoT0E?oc=5)
 - 2026-12-31 〔社会〕 [【府中市】ボランティアの始め方 市の募集は37種類、1月に入門研修 - 選挙ドットコム](https://news.google.com/rss/articles/CBMiX0FVX3lxTFB6Y1gxaVhjeGZNZXYyYUQ2WEg5aml1a3pLckpmV3Zob1RwbGdfS1NOS1I5cUhiNDNsQjZnT0NGRFFiUlhEWTJjbUZTZ2FzRmZaR21lem13WWZjLXhyT080?oc=5)
+- 2026-12-31 〔社会〕 [おせち「とってもうれしい」 三沢市社協、独り暮らしのお年寄りに善意届け - デーリー東北](https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBxaDcyX0MwMmtEM0EwN3hleHJYRjZfek5zOHRaazg2QmdGWENVM0hvQ2oxRlRaQlZXNzRWOVI5dmExenhtaENwV3UyLXJQclNad2V0NkowR2NtSERsR2tvNjU2YTJoT0E?oc=5)
 - 2026-12-30 〔国〕 [孤独・孤立対策で都内初のAI相談窓口開設 八王子市 - NHKニュース](https://news.google.com/rss/articles/CBMiX0FVX3lxTE9RcmNtSTZZSTNTT2RxTk44RlJFNGU0dnJvR3ZtOXJIOVlwV0k5cmZtbXk3akZWY0UtaG1iVDB0SE1wanpJd0thTmZmWllkRmxybDZIdFdiTXJ3WUhQaHdR?oc=5)
 - 2026-12-30 〔社会〕 [フォーカス＞道民意識調査 地域課題にＡＩ 道半ば 除雪判断の確率算出／高齢者フレイル予防 「未成熟」 自治体導入慎重 - 北海道新聞デジタル](https://news.google.com/rss/articles/CBMiWkFVX3lxTE5VZlhodmxrTWQzMVA5RmplUUE0OTJwU05uUnFzbThDWWlhaU5xakZFeXVpZ005dWloY1RSREJEcmhweUlCVkoyaVp2UzBHR3RxaUJRZHdJbVppZw?oc=5) ― 浄化療法・健康・医療
 - 2026-12-30 〔議会〕 [令和8年を振り返って ～地域活動とまちづくりへの思い～ ３回目／全３回 - 選挙ドットコム](https://news.google.com/rss/articles/CBMiX0FVX3lxTFBXdFJGRV9CUkVXMWhfQ2RlM0NTcFJYWFc2cWVqVVc3LVR2TFVPY3pscEdvNnRDVk1MdUN2QnpMZzZ4NVl4ZmpaQUROclc0WTh2OUhNX1MydER1WGZoRFRj?oc=5) ― 議会・議員
@@ -118,15 +118,18 @@
 - 2026-12-25 〔国〕 [「学校の『危機管理マニュアル』等の評価・見直しガイドライン」改訂案に関するパブリック・コメント（意見公募手続）の実施について](https://public-comment.e-gov.go.jp/servlet/Public?CLASSNAME=PCMMSTDETAIL&id=185001523&Mode=0) ― 美術文化・教育
 - 2026-12-25 〔国〕 [学校保健安全法施行規則の一部を改正する省令案に関するパブリック・コメント（意見公募手続）の実施について](https://public-comment.e-gov.go.jp/servlet/Public?CLASSNAME=PCMMSTDETAIL&id=185001522&Mode=0) ― 浄化療法・健康・医療・美術文化・教育
 - 2026-12-25 〔社会〕 [認知症カフェパークゴルフ輪 金目小との交流で表彰 居場所づくりに重点〈平塚市・大磯町・二宮町・中井町〉 - ｄメニューニュース](https://news.google.com/rss/articles/CBMie0FVX3lxTE1JMWFpR1ltQmRwanR1Z044LWFEcFp5QWZoaHJWdm9iT1pfTXJfaHVxRDVjb3R1MEExNnpfQWZmWDNITzJBdTFZTmFWOG1TY1ZlTktMelBZT1FmUTNqLThOM3RzN2VIaWtINTc1cDViMC1JXzd0WGNDcEgyMNIBgAFBVV95cUxPNUltbHE4VkswOG1ERFdNV0M1NmVxbGgwVkVCYnNCNDd6ZHZwZ25kX0pQSnZDUXFpSVc1T0pOcUlsNF92ZWtWeTJpOWFBN1ZjM285UnVLRUR0Um9uOE96Y09lajJLU0RmVHo1LVFnTzlqc3VIdWJCcUNnTmV2Rk42Sw?oc=5) ― 浄化療法・健康・医療
-- ……ほか 43 件（news/db.jsonl）
+- ……ほか 37 件（news/db.jsonl）
 
-### 広島（145件）
+### 広島（130件）
 
-- 2027-01-01 〔議会〕 [広島市議会議員（佐伯区） 石田しょうこ - 公明党](https://news.google.com/rss/articles/CBMiwAFBVV95cUxQaERycVplZVFXbW9rT3JrRXpBVWFJQzJDMFpFV29LblNwaDZOV1I4VjFUTXh1NWpWRlRJODRaVndJd2ZiMnZ1WHBuQkQzSjUtQXlJWGt2RHNLaS1wMzAzMkdqbFR5VDhTSkd5R013QWVSYmwxLXdfT29mcWZBc1FMaTB6Ykg1U1p2eFdIOXBnaGRPQnNRVjMyU01md19zQmJLVGhJaVJiRnYxekxjYk5jUzRvNzZ3NGZlY0Zlb0QyNXI?oc=5) ― 議会・議員
+- 2027-01-02 〔議会〕 [【廿日市市】噛める！美味しい！入れ歯の可能性。 - 選挙ドットコム](https://news.google.com/rss/articles/CBMiX0FVX3lxTFB5YjVNNWtfakt1N2EyMkhuSHM1RWFENFFFV2NFRTQ4Q2ZLMnFoRW95aGtrVm9SNE1kTHRPTWFDRWx5UTZJTG01a0t4b2IyTTFOTDZmNXBCekxLREthRERN?oc=5) ― 議会・議員
 - 2027-01-01 〔議会〕 [令和9年新年のご挨拶｜広島市議会の3つの課題を問う！ - 選挙ドットコム](https://news.google.com/rss/articles/CBMiX0FVX3lxTE1DOW11N1NuVmY1RGZHUlBUTV82NktjRzZiaHFHbkp1ak00NG5CRW1ZQ0ZueU1Hckx3R0l1NkxiSVpDRENaaWdYTVBKOHh6S3J3THdxczM2ZXZVeWNubDU0?oc=5) ― 議会・議員
+- 2027-01-01 〔議会〕 [広島市議会議員（佐伯区） 石田しょうこ - 公明党](https://news.google.com/rss/articles/CBMiwAFBVV95cUxQaERycVplZVFXbW9rT3JrRXpBVWFJQzJDMFpFV29LblNwaDZOV1I4VjFUTXh1NWpWRlRJODRaVndJd2ZiMnZ1WHBuQkQzSjUtQXlJWGt2RHNLaS1wMzAzMkdqbFR5VDhTSkd5R013QWVSYmwxLXdfT29mcWZBc1FMaTB6Ykg1U1p2eFdIOXBnaGRPQnNRVjMyU01md19zQmJLVGhJaVJiRnYxekxjYk5jUzRvNzZ3NGZlY0Zlb0QyNXI?oc=5) ― 議会・議員
+- 2027-01-01 〔地域〕 [健康診査の集団検診日程(9年1月、2月) - 広島市公式ウェブサイト](https://news.google.com/rss/articles/CBMiZEFVX3lxTE1JLTM4ZDFWS1JfalBHZXZIcFNsU25aTGhOOEZONWxJRWtsQ2xRX0dvNW5xWWEycWdTLUhjdTJQWTllekdGTWZaUGNYZHlYSlpHSzdxSlMwMVFBNzJkQUp3Ry03aXA?oc=5)
+- 2027-01-01 〔議会〕 [府中町2丁目、餅つきに参加しました。 - 選挙ドットコム](https://news.google.com/rss/articles/CBMiX0FVX3lxTFBfU0JOaXJ4VE5yYm9TQ0pKRWdSeDJtamo1V3RrNjN4ekRhUld5WDROTzhfMUN5aUVHSmRQM1htNm5tMnRvbDlZeGRxekhrZjVGblo4UGR5ajFvaGlkb20w?oc=5) ― 議会・議員
+- 2026-12-31 〔議会〕 [【若葉台の歩道を塞ぐ枝】区を越えて動いた広島市議に感謝 - 選挙ドットコム](https://news.google.com/rss/articles/CBMiX0FVX3lxTE9ieXJfRkxwZDVmbmR0NlRyVHJMLXUwejljaHJSdXpTVjhHTFVMYTJXREZZUWRnZVFKcUxGUEFscmF2N0N3Vlo1bnZWSHBCZkcxcHV0N01LWnlLMXk0Smpz?oc=5) ― 議会・議員
 - 2026-12-31 〔議会〕 [広島県議選に元国会議員続々名乗り、3人立候補は異例 現職に警戒感広がる - 中国新聞デジタル](https://news.google.com/rss/articles/CBMiWkFVX3lxTE5ibUlhU2FpZ0g1T3J2SWtIZkxISjZPbFMzYXNIWWR1QXFaSllpQVdqbFpsX3lqanhUbnppbGFEWjZTVW9kOVdLci0tTTFnUzBVVzVIQnFTSHZhQQ?oc=5) ― 議会・議員
 - 2026-12-31 〔議会〕 [非核三原則「将来も堅持」決議へ 広島市議会 - 中国新聞ヒロシマ平和メディアセンター](https://news.google.com/rss/articles/CBMiV0FVX3lxTE1zVXFEaXJ4RnJwUUczbGVXcGhTOEY4ZjBsN0N4NmNMd2FWS0U0VE1JM3gwZm9yaEVISEg0cHB2azdZaWRGN2FOR1lSd0FPOFhLSjFXNzc3aw?oc=5) ― 議会・議員
-- 2026-12-31 〔議会〕 [【若葉台の歩道を塞ぐ枝】区を越えて動いた広島市議に感謝 - 選挙ドットコム](https://news.google.com/rss/articles/CBMiX0FVX3lxTE9ieXJfRkxwZDVmbmR0NlRyVHJMLXUwejljaHJSdXpTVjhHTFVMYTJXREZZUWRnZVFKcUxGUEFscmF2N0N3Vlo1bnZWSHBCZkcxcHV0N01LWnlLMXk0Smpz?oc=5) ― 議会・議員
 - 2026-12-30 〔議会〕 [シャレオとエールエール再生、広島市が土地売却益を活用へ 西風新都の2カ所 - 中国新聞デジタル](https://news.google.com/rss/articles/CBMiWkFVX3lxTFBYSXk1ZUFrOFNiUmFmaEdLYlBtZThoajBwdThIMXFqM0tOdmpZN2FvTnBzeDNRbkJOWEVQc2RsTU94SFNubVdWajdlS0dtZHRGbkZ5MkhlLTVsUQ?oc=5) ― 議会・議員
 - 2026-12-30 〔議会〕 [【火事】広島県坂町で民家全焼、1人重傷 - 47NEWS](https://news.google.com/rss/articles/CBMiS0FVX3lxTE5TT0F3X1J6TFNwaFBGdWlCY3luYk03NXdXZlpVYkFVajBLRHF0bUhieFhqYW5mQ3BMMGJpcndaTkNzMlRsdkdoUC1TMA?oc=5) ― 議会・議員
 - 2026-12-30 〔地域〕 [認知症、寝たきり…高齢の犬12匹が暮らす「老犬ホーム」に密着 「みてあげられない、ごめんね」泣きながら愛犬を預ける飼い主も 【広島発】 - FNNプライムオンライン](https://news.google.com/rss/articles/CBMiX0FVX3lxTE1Hby1yV1RZbklwcnV0X0VsYlVGQ2d2eXZqYjIxcDFPQUxuQ0syczR6MmJCWWd0cTdiSlNiSld2am51aUltRmowWmZfa1QxZkxoNW54RzR5Z2N1VzJEUzY0?oc=5) ― 浄化療法・健康・医療
@@ -138,45 +141,42 @@
 - 2026-12-28 〔議会〕 [平和を柱にした交流へオーストリア訪問 広島県と県議会の一行 将来の友好提携目指す （2026年12月27日掲載） - 日テレNEWS NNN](https://news.google.com/rss/articles/CBMihwFBVV95cUxQZTRyOGczRG1wc2U3c3VKR05oRVd5djhoQV9RSHZpR0c4RXpIa2ZIeU9ZZ2R5ZDJsa09TdmRSWHJCZ0VKbEpmeFh0TXJQa1lnSjJKRkdBQTdQUWJ2YVB3VUM3VHVJcTdUQ0k2bEk0UzlhNEQxMzY4bmxQaUZsUFZXQk9WQnBpVlU?oc=5) ― 議会・議員
 - 2026-12-28 〔議会〕 [1992年仮釈放中に福山市で知人女性を殺害 法務省が西山省三死刑囚の死刑執行（広島ホームテレビ） - ｄメニューニュース](https://news.google.com/rss/articles/CBMigwFBVV95cUxQYlF3V0ROSlFCWVBDYXE4UW9Cc0RaVGtiT0tQRTNOcjdKMDNKQ2ZpUm1jd2Z6THFTODZMbFNoS2VydU9EVkJmZWhWVHloRXoyR1c5RVpPREN6NmdMM1VNUGZDUkJqLXZwN0RkeDRCdjFuYk5WSFFuNU1jLUdtSjVGams5SQ?oc=5) ― 議会・議員
 - 2026-12-28 〔議会〕 [JR芸備線の存廃議論、広島県議会で質問1つだけ 12月の定例会「バス転換やむを得ない」の声【鉄路のあす】 - 中国新聞デジタル](https://news.google.com/rss/articles/CBMiWkFVX3lxTE1WY0RaaVAwNlZEOVBuSDFlZ29kTUs3LWV6NHEtZGtkLXFYVHdzb1dmTWdxeVdPelFVYXEtSS1tdU9oZ0Uzdl9FRktCdXU0S09rMllOd3NqZUVUZw?oc=5) ― 議会・議員
+- 2026-12-28 〔地域〕 [12月31日（木）の広島県内当番医 - 中国新聞デジタル](https://news.google.com/rss/articles/CBMiWkFVX3lxTE5Ec3JCY2otWXV6YkM5V1FINXlsV1h2bERsQ2dueTBfdTRCUEhvMmRjMkdEdGZyRW16Nnp2LWZGd1BPbjRaYkFJNjFaUkpMV0hTYUZCYTh6RmNVQQ?oc=5)
 - 2026-12-28 〔議会〕 [江田島市長選挙 新人の長坂実子氏が初当選 対立候補と16票差で勝利 県内市町で初の女性首長 投票率は48.12％で過去最低 | RCC NEWS | 広島ニュース | RCC中国放送 - TBS NEWS DIG](https://news.google.com/rss/articles/CBMiWkFVX3lxTFBnbEkyS08yMU5wYkF6OTA5c1l5ZVpEWWxEd1dZbG9GdnV5OU5MMm5nTnZyWDFWUmtWRGJBSTVuMkZVT3FaZTdBOF9fcUQ4YWcyN3JSNmxlUVdkQQ?oc=5) ― 議会・議員
 - 2026-12-28 〔議会〕 [プロ5団体のチケットが「あとふる」でふるさと納税返礼品に！ - 広島市公式ウェブサイト](https://news.google.com/rss/articles/CBMieEFVX3lxTE1Gd0tmNjJQV0pZU21qd1c1akpteEp1Z3MteGJ1cG0xcGtFUlVRUnRtUTRhbDFmeTVXUGlqREYtRDIzbHQxTkt6N09obVFJMWlrdkh1RGZvdmZlWTZIdmJvS2xpcVRMSFpwSzRYVGNIU3pIOGFXZHBuRA?oc=5) ― 議会・議員
-- 2026-12-28 〔議会〕 [平和を柱にした交流へオーストリア訪問 広島県と県議会の一行 将来の友好提携目指す - 日テレNEWS NNN](https://news.google.com/rss/articles/CBMihwFBVV95cUxQZTRyOGczRG1wc2U3c3VKR05oRVd5djhoQV9RSHZpR0c4RXpIa2ZIeU9ZZ2R5ZDJsa09TdmRSWHJCZ0VKbEpmeFh0TXJQa1lnSjJKRkdBQTdQUWJ2YVB3VUM3VHVJcTdUQ0k2bEk0UzlhNEQxMzY4bmxQaUZsUFZXQk9WQnBpVlU?oc=5) ― 議会・議員
-- 2026-12-28 〔地域〕 [12月31日（木）の広島県内当番医 - 中国新聞デジタル](https://news.google.com/rss/articles/CBMiWkFVX3lxTE5Ec3JCY2otWXV6YkM5V1FINXlsV1h2bERsQ2dueTBfdTRCUEhvMmRjMkdEdGZyRW16Nnp2LWZGd1BPbjRaYkFJNjFaUkpMV0hTYUZCYTh6RmNVQQ?oc=5)
 - 2026-12-28 〔議会〕 [（広島）福山市三之丸町で痴漢 １２月２７日 - ｄメニューニュース](https://news.google.com/rss/articles/CBMinAFBVV95cUxNcHlsRjh6NTg0dkE4YmR2YkpNQm1oTWtjcnRZVU05ZV9zb3l5THJ3X3ZqX1Q4QnltdjRSMVNQdTY1WWNNZmJuakc2RnpoX2tmejVRWlo4amJZLUswelUtbGJmeWlJZGc2VUgwZkdyOGFfTHdiYlFZUWdsSS1yMklMR0w4b29CUHhEUXlfTUhHbjFvU3MtLUE3RTFfM0fSAaIBQVVfeXFMTmxtM3RtaEtvbFVVUVJLZDNjb0hHanVkV2NhNkNBQ3ZpRDAxS2tlUXRuSVhiTnhIei1rVGRfU2pmdlYyb2Ffa2hZdU94NXA5UElva1hLVl83MC1vbGtLdHpxODVEclV1b0hGN3VJbkMxTkRNOUR2Nm4wYnZPaTJVNDh2bnNoYjQtR2w3T19LdzNGV3k5d1dpeWZBbGdSenM5Ri1n?oc=5) ― 議会・議員
-- 2026-12-27 〔議会〕 [広島・江田島市長選は新人の長坂実子氏が初当選「島外へ出た後もいずれは帰ってきたいと思える街づくりを」…16票差で新人の安西翔平氏破る - 読売新聞](https://news.google.com/rss/articles/CBMickFVX3lxTE9mOUtaMzZkYTYxdEZTbndyUElYeDBsMzBMUmx2b3Zjb1BzSnpyZmozOElvSVQxZ3BpR21xUlE0Y3JQcFhTbFpuYjAyeVZqOXljcUpfOFJyOE1US1lFTzhXTnlXTFV5N2VYdWNiaTRZcWVPQQ?oc=5) ― 議会・議員
-- 2026-12-27 〔議会〕 [きずなの会 : ブログ : 広島市議会議員（佐伯区） 石田しょうこ - 公明党](https://news.google.com/rss/articles/CBMigAFBVV95cUxObXJkNkpLMXJuUzI0eXhRVjd2aEcwTFY2SjAxU0Rlc2R2aHBFTHhmXzBQTnlMWXRISVp4Tm90MnZ6RDhTNUlaYkRfdlpNMVJJU3ZlV19EZ0dvY0ZkbzVxTDZVMHNQSDlBbndKNW9vb0VBSUZpZmRUMVNkS0hBUloyWg?oc=5) ― 議会・議員
-- 2026-12-26 〔議会〕 [広島県の大雪 夜のはじめ頃にかけて警戒 三次・庄原に「大雪警報」（2026年12月26日掲載）｜広テレ！NEWS NNN - 日テレNEWS NNN](https://news.google.com/rss/articles/CBMihwFBVV95cUxOM3M4NzdPNy1EdWUyQzhibzc2UDlDajRuRlJIdW94dmY1akViWVZiQzBBOERXRGpxMEF2ZHNUaHE3RHFhRVQybmFRQnBweGp5ZW1ySTdtdFlNekNRWDVqMjVUQ21aZ3VpU1pWTkVSNUNoYmotQ1VFSU81cmRCQ2E2RGozSHA2a28?oc=5) ― 議会・議員
-- 2026-12-26 〔議会〕 [【大雪警報】広島県・三次市、庄原市に発表 10:13時点 - Excite エキサイト](https://news.google.com/rss/articles/CBMic0FVX3lxTFBoYjhqVFRJVkl3SE8yeVBhcDVBejBnOHZjVnByWG1sYTI1dFZ5V3BWX0thclJ1eTFwWHJ2UlJBSUNUTmNJMjJDNUpWMWNtTFIwc3VsVmoxdTE1a1BvUy1IVnRlS1p3N3VmdnB2OHE2dzZfTkE?oc=5) ― 議会・議員
-- ……ほか 120 件（news/db.jsonl）
+- 2026-12-28 〔議会〕 [平和を柱にした交流へオーストリア訪問 広島県と県議会の一行 将来の友好提携目指す - 日テレNEWS NNN](https://news.google.com/rss/articles/CBMihwFBVV95cUxQZTRyOGczRG1wc2U3c3VKR05oRVd5djhoQV9RSHZpR0c4RXpIa2ZIeU9ZZ2R5ZDJsa09TdmRSWHJCZ0VKbEpmeFh0TXJQa1lnSjJKRkdBQTdQUWJ2YVB3VUM3VHVJcTdUQ0k2bEk0UzlhNEQxMzY4bmxQaUZsUFZXQk9WQnBpVlU?oc=5) ― 議会・議員
+- 2026-12-28 〔議会〕 [餅つき : ブログ : 広島市議会議員（佐伯区） 石田しょうこ - 公明党](https://news.google.com/rss/articles/CBMihAFBVV95cUxPUWJlRkY1OGRfRTIxSUhUeUo3c3gxemdXay1oM1NsUG9ISklqSWZrakhYMlNNcjBCdWZXamFXWkwwUVhRMndNVENsRVRmME11SEkzUGxieDk3LVZabjBlSkM5VHJMaEx4QXdNLXRHNC1NRzRvdGxKaDZLOWhuN2lsX2xxY1A?oc=5) ― 議会・議員
+- ……ほか 105 件（news/db.jsonl）
 
-### 議会・議員（371件）
+### 議会・議員（362件）
 
-- 2027-01-01 〔議会〕 [広島市議会議員（佐伯区） 石田しょうこ - 公明党](https://news.google.com/rss/articles/CBMiwAFBVV95cUxQaERycVplZVFXbW9rT3JrRXpBVWFJQzJDMFpFV29LblNwaDZOV1I4VjFUTXh1NWpWRlRJODRaVndJd2ZiMnZ1WHBuQkQzSjUtQXlJWGt2RHNLaS1wMzAzMkdqbFR5VDhTSkd5R013QWVSYmwxLXdfT29mcWZBc1FMaTB6Ykg1U1p2eFdIOXBnaGRPQnNRVjMyU01md19zQmJLVGhJaVJiRnYxekxjYk5jUzRvNzZ3NGZlY0Zlb0QyNXI?oc=5) ― 広島
+- 2027-01-02 〔議会〕 [（府中市 中学校 内申点）府中市内の公立中学校の内申点（評点）に学校間の格差はあるのか？（府中市議会議員 ゆうきりょう） - www.r-yuuki.jp](https://news.google.com/rss/articles/CBMiTkFVX3lxTFBoYXRZaWt0MkhlNG1aOXp2X25WZFRvNWtKOEw0VThHS3k2Y19xZWJhd20yYmItbEhTTDItZUEwOWZvaGZSUkxGb0dHR3oyZw?oc=5) ― 美術文化・教育
+- 2027-01-02 〔議会〕 [【府中市】シェアサイクルの置き場は市内164か所 3月から料金が上がります - 選挙ドットコム](https://news.google.com/rss/articles/CBMiX0FVX3lxTFB6Y3Yyd3AxY1hmQXRGNlNtVzE0RXVkM2NQdGFDMkFFQzdER1NRYm5lTVNQSllobnZGbUtRWl9KQ1Q0UXp6VHkxenJUTkJ2MWpjak1TQklMY0lFRnY5VTVv?oc=5)
+- 2027-01-02 〔議会〕 [🎉1月11日は成人の日記念青年のつどい｜LINEで事前申込みを🎉 - 選挙ドットコム](https://news.google.com/rss/articles/CBMiX0FVX3lxTE53T2RoSWlRbTFNaTg3YTJ1YkQ4VHU4NUd5YWQ4MFVIZmRKZzhCTWZaYzVWdk1iOW4xRm1CRHp4ZGhWOG1IS0w5aUxWZW91UmlNeUt5dU9LMUkwOWt2RFBj?oc=5)
+- 2027-01-02 〔議会〕 [【廿日市市】噛める！美味しい！入れ歯の可能性。 - 選挙ドットコム](https://news.google.com/rss/articles/CBMiX0FVX3lxTFB5YjVNNWtfakt1N2EyMkhuSHM1RWFENFFFV2NFRTQ4Q2ZLMnFoRW95aGtrVm9SNE1kTHRPTWFDRWx5UTZJTG01a0t4b2IyTTFOTDZmNXBCekxLREthRERN?oc=5) ― 広島
 - 2027-01-01 〔議会〕 [令和9年新年のご挨拶｜広島市議会の3つの課題を問う！ - 選挙ドットコム](https://news.google.com/rss/articles/CBMiX0FVX3lxTE1DOW11N1NuVmY1RGZHUlBUTV82NktjRzZiaHFHbkp1ak00NG5CRW1ZQ0ZueU1Hckx3R0l1NkxiSVpDRENaaWdYTVBKOHh6S3J3THdxczM2ZXZVeWNubDU0?oc=5) ― 広島
-- 2027-01-01 〔議会〕 [（府中市）令和九年元旦、府中市民の皆様へ・・府中市議会議員 ゆうきりょう から年頭のご挨拶 - 市民派無所属 府中市議会議員 結城亮](https://news.google.com/rss/articles/CBMiTkFVX3lxTE5rZkZnSjcwSXF2NE9XUjZYRjVOV3lkX2ZpZ3ZERk5jLUtSRV9OM3l4alRCNG5OOVBVdmE5TVViVlV2QmFobnc1NGhoemlfdw?oc=5)
-- 2027-01-01 〔議会〕 [２０２６年大晦日 - 公明党](https://news.google.com/rss/articles/CBMizwFBVV95cUxQa1A3bnNiX3RrM211RnA2Tld2eFhJOE5YYTR3UEJfZXJadGVSTUNhTFpRNWN4LTM5anFJekViMk5JdUJUd242aVRYYk1tRUE3VHA2ZmdTUlFEN2xxNVJtT09wVjlaa2xJejU4NzdMR1Z0X2Q0Mmh5dUFyVDBQNXJNdlMwbF9zazZtZmhydzMwdVhtSDFYazU2VTNyb2FuaW82NXR6V1lGcHF6bl9ObWx0LTFJcENqeFhpNkEyODNWZUl2cm1NbGJVNmhvV0owQnM?oc=5)
-- 2027-01-01 〔議会〕 [【府中市】「府中」の名前の由来は？ 新春に訪ねたい国の史跡 - 選挙ドットコム](https://news.google.com/rss/articles/CBMiX0FVX3lxTE9GRDNFU0VXbmsxUDVaWDVpcVpxOXpnZk1fb3JDWDZ0M0RvOEdHZEEtOUViYkxHanJFMWVSYlpPd293cDBnNlFYalF5MktIYVcxT3l6dUdVR05RWkZpWWVR?oc=5)
-- 2027-01-01 〔議会〕 [（府中市 街づくり）府中市の３０年後（２０５５年ごろ）はどうなっているか・・その課題克服のために（府中市議会議員 ゆうきりょう） - 市民派無所属 府中市議会議員 結城亮](https://news.google.com/rss/articles/CBMiTkFVX3lxTFA1dnhZSHMzeXh5Qkd6T0dfdXIzbTg0emYxLXhIbzJfMWY3SXRwMXZXeFRiejFFM1o3bVExZHh1MFRTaTdCb0ZiWUdpaF92UQ?oc=5)
 - 2027-01-01 〔議会〕 [【府中市】府中市の1月の催しまとめ - 選挙ドットコム](https://news.google.com/rss/articles/CBMiX0FVX3lxTE1iZW5QUWtUamFldjk1LWtXTTM4NzFJSUlDTS1BNGJIV2tOY05RbTNvd3RSdUJrQ3FxVkJPWUNqRkVjT2ljdEJoSGFaSWJmdUlJNWVfcEpfaHBVc1llTzdv?oc=5)
-- 2027-01-01 〔議会〕 [【府中市】新年のごあいさつ 市役所「はなれ」開庁とどんど焼き、1月の予定 - 選挙ドットコム](https://news.google.com/rss/articles/CBMiX0FVX3lxTE1aZ25fWEhSaWhGUXFqVFU1bFJpLURUZ000aDVwWFplV2dPZm9xNURaQW5COGI2TmF2eGtKc0NGaGFXWDJnNVlWTWZoLWtuZktXc29VdkJHdUdkVTc3a1VJ?oc=5)
+- 2027-01-01 〔議会〕 [２０２６年大晦日 - 公明党](https://news.google.com/rss/articles/CBMizwFBVV95cUxQa1A3bnNiX3RrM211RnA2Tld2eFhJOE5YYTR3UEJfZXJadGVSTUNhTFpRNWN4LTM5anFJekViMk5JdUJUd242aVRYYk1tRUE3VHA2ZmdTUlFEN2xxNVJtT09wVjlaa2xJejU4NzdMR1Z0X2Q0Mmh5dUFyVDBQNXJNdlMwbF9zazZtZmhydzMwdVhtSDFYazU2VTNyb2FuaW82NXR6V1lGcHF6bl9ObWx0LTFJcENqeFhpNkEyODNWZUl2cm1NbGJVNmhvV0owQnM?oc=5)
 - 2027-01-01 〔議会〕 [【府中市】謹んで新年のご挨拶を申し上げます 今年取り組みたい30のこと - 選挙ドットコム](https://news.google.com/rss/articles/CBMiX0FVX3lxTE8tZ3ZtZWNkYU5Xd0RGQ1p0NVloVUQ0X3FpTkcyeTNpSGlveHhuS014VDdLbDZyTU9nQWVmSDd2dXZpcktpUG41MGJoa19jQmJOVmhPZEFfeFljSnM4VjdJ?oc=5)
-- 2027-01-01 〔議会〕 [【府中市】2027年 府中の歳時記 くらやみ祭や、3回ある酉の市も - 選挙ドットコム](https://news.google.com/rss/articles/CBMiX0FVX3lxTE9pUUJ3RWtTMHZIdkEyaF9iVnpaQWl5NU9RdUtKR3ltOER6VUdZNEpjU2lTWXJqM095VUdLamxoSzdXSWRkenc3S3kydUhldi1ncTF0bnVrUG8tY29YVXJ3?oc=5)
+- 2027-01-01 〔議会〕 [（府中市）令和九年元旦、府中市民の皆様へ・・府中市議会議員 ゆうきりょう から年頭のご挨拶 - 市民派無所属 府中市議会議員 結城亮](https://news.google.com/rss/articles/CBMiTkFVX3lxTE5rZkZnSjcwSXF2NE9XUjZYRjVOV3lkX2ZpZ3ZERk5jLUtSRV9OM3l4alRCNG5OOVBVdmE5TVViVlV2QmFobnc1NGhoemlfdw?oc=5)
+- 2027-01-01 〔議会〕 [広島市議会議員（佐伯区） 石田しょうこ - 公明党](https://news.google.com/rss/articles/CBMiwAFBVV95cUxQaERycVplZVFXbW9rT3JrRXpBVWFJQzJDMFpFV29LblNwaDZOV1I4VjFUTXh1NWpWRlRJODRaVndJd2ZiMnZ1WHBuQkQzSjUtQXlJWGt2RHNLaS1wMzAzMkdqbFR5VDhTSkd5R013QWVSYmwxLXdfT29mcWZBc1FMaTB6Ykg1U1p2eFdIOXBnaGRPQnNRVjMyU01md19zQmJLVGhJaVJiRnYxekxjYk5jUzRvNzZ3NGZlY0Zlb0QyNXI?oc=5) ― 広島
+- 2027-01-01 〔議会〕 [（府中市 街づくり）府中市の３０年後（２０５５年ごろ）はどうなっているか・・その課題克服のために（府中市議会議員 ゆうきりょう） - 市民派無所属 府中市議会議員 結城亮](https://news.google.com/rss/articles/CBMiTkFVX3lxTFA1dnhZSHMzeXh5Qkd6T0dfdXIzbTg0emYxLXhIbzJfMWY3SXRwMXZXeFRiejFFM1o3bVExZHh1MFRTaTdCb0ZiWUdpaF92UQ?oc=5)
+- 2027-01-01 〔議会〕 [【府中市】「府中」の名前の由来は？ 新春に訪ねたい国の史跡 - 選挙ドットコム](https://news.google.com/rss/articles/CBMiX0FVX3lxTE9GRDNFU0VXbmsxUDVaWDVpcVpxOXpnZk1fb3JDWDZ0M0RvOEdHZEEtOUViYkxHanJFMWVSYlpPd293cDBnNlFYalF5MktIYVcxT3l6dUdVR05RWkZpWWVR?oc=5)
+- 2027-01-01 〔議会〕 [【府中市】新年のごあいさつ 市役所「はなれ」開庁とどんど焼き、1月の予定 - 選挙ドットコム](https://news.google.com/rss/articles/CBMiX0FVX3lxTE1aZ25fWEhSaWhGUXFqVFU1bFJpLURUZ000aDVwWFplV2dPZm9xNURaQW5COGI2TmF2eGtKc0NGaGFXWDJnNVlWTWZoLWtuZktXc29VdkJHdUdkVTc3a1VJ?oc=5)
 - 2027-01-01 〔議会〕 [あけましておめでとうございます - 選挙ドットコム](https://news.google.com/rss/articles/CBMiX0FVX3lxTE9PMEM3N3dRVGdiM0owZE1mdlp5SkxFb2ZaenRTcFRBMGx3dHBFbmJIcENSSUJ4elByVlRSVW1rSHB4RHk1eHJlWkdiWjA5aHg5TWVKOXBDTHBrM3lxa2hJ?oc=5)
-- 2026-12-31 〔議会〕 [【府中市】お正月に親の変化に気づいたら 地域包括支援センターへ - 選挙ドットコム](https://news.google.com/rss/articles/CBMiX0FVX3lxTE1TZi1UbTVVdllhdmhUcm9XQTU0TzhQc0NGQlcxMm1rQVFDSTN4YkwybDZuZ3AtNEw5bHRtcEVBZTlpTXM3RUExeXFzcGtqWVB1SnpZaXNZeVhiSzA5Nktr?oc=5) ― 浄化療法・健康・医療
-- 2026-12-31 〔議会〕 [【府中市】大國魂神社の初詣ガイド 開門時間と電車、年越しの雨への備え - 選挙ドットコム](https://news.google.com/rss/articles/CBMiX0FVX3lxTFBiOWN4bVN5cm94QXVQTkFEa1JXbmgzamdNb3ZybC1yS0V2TnRwSG9DVmhCVVZvX0c1a2Frc1RqQWtWZVpIUUpnb1BVRUotSktDY09LRUh1R1pFT3p4aElZ?oc=5)
-- 2026-12-31 〔議会〕 [年末の御礼。心から感謝申し上げます！ - 選挙ドットコム](https://news.google.com/rss/articles/CBMiX0FVX3lxTE5qR3A5bTB1ckRLMDVTdHhRWm8wRkFSNzNmQXBZWUNLMTgwbllsbWJjSnFzcVdHSDllQ05tQWQzVGh1dHpxZjdWRjBqaWNFM0xnUi1WU2h1R05ONXpDTHo4?oc=5)
-- 2026-12-31 〔議会〕 [広島県議選に元国会議員続々名乗り、3人立候補は異例 現職に警戒感広がる - 中国新聞デジタル](https://news.google.com/rss/articles/CBMiWkFVX3lxTE5ibUlhU2FpZ0g1T3J2SWtIZkxISjZPbFMzYXNIWWR1QXFaSllpQVdqbFpsX3lqanhUbnppbGFEWjZTVW9kOVdLci0tTTFnUzBVVzVIQnFTSHZhQQ?oc=5) ― 広島
-- 2026-12-31 〔議会〕 [【府中市】大晦日の大國魂神社は夜通し開門 初詣の時間と終夜運転の電車 - 選挙ドットコム](https://news.google.com/rss/articles/CBMiX0FVX3lxTE9aM3Jvc05VRDRheElpN19oWVEtR2NYOTRpYmJfVWxOQjFZUC16cjZGQVA2NVlwblhqYmJSUGlnZ1ZlWU5nUk5MODFITTE5LU5iY3d5N1h0WmRSbVJla3Fv?oc=5)
-- 2026-12-31 〔議会〕 [【府中市】2026年の府中を月ごとに振り返る 暮らしはどう変わったか - 選挙ドットコム](https://news.google.com/rss/articles/CBMiX0FVX3lxTE5TZEhodE5EVV9nQ3RxM0plVEJSUklpNVNCZi03UVhabjZ0V3dhaEd0em1yNFgtM0V3NG5uQUp6LVNGdEQ1TmlUaXNHNHV2M0taMFgtZmRCd3VPb2FGTHRV?oc=5)
-- 2026-12-31 〔議会〕 [非核三原則「将来も堅持」決議へ 広島市議会 - 中国新聞ヒロシマ平和メディアセンター](https://news.google.com/rss/articles/CBMiV0FVX3lxTE1zVXFEaXJ4RnJwUUczbGVXcGhTOEY4ZjBsN0N4NmNMd2FWS0U0VE1JM3gwZm9yaEVISEg0cHB2azdZaWRGN2FOR1lSd0FPOFhLSjFXNzc3aw?oc=5) ― 広島
-- 2026-12-31 〔議会〕 [【若葉台の歩道を塞ぐ枝】区を越えて動いた広島市議に感謝 - 選挙ドットコム](https://news.google.com/rss/articles/CBMiX0FVX3lxTE9ieXJfRkxwZDVmbmR0NlRyVHJMLXUwejljaHJSdXpTVjhHTFVMYTJXREZZUWRnZVFKcUxGUEFscmF2N0N3Vlo1bnZWSHBCZkcxcHV0N01LWnlLMXk0Smpz?oc=5) ― 広島
-- 2026-12-31 〔議会〕 [【2026年】年末のご挨拶・令和8年12月議会報告 - 選挙ドットコム](https://news.google.com/rss/articles/CBMiX0FVX3lxTE1YSEZ5cUVBc3BoUjhKcFRFZVFaQzZWckhuWEdORnQ5YV82ZXpKakdKZ2VmTk4zcjd6RnJlYnRWRHZKU3lDU180eHdGdUFVc0w2QWZ4QWRqU1Bvd1l6UllN?oc=5)
-- 2026-12-31 〔議会〕 [#【2026年を振り返る】そして初当選から3年8か月の議員活動｜尾道市議会議員 冠まさてる - 選挙ドットコム](https://news.google.com/rss/articles/CBMiX0FVX3lxTE45b1BOQzNTOEY2WF84ZU1ULTRGbFlENUc1RktKT0J4aWtZVTZRQ2pXa183SHZTREJXV2VUX0NfTUc1em05WU9LR0tmU3NsNmo3RFd6cXBSX09OaF9KRVlv?oc=5)
-- 2026-12-31 〔議会〕 [（府中市）住みやすい街、府中の要素とはなにか、またこれからの課題は・・昭和の「遺産」を引き継ぎ、発展させるために（府中市議 ゆうきりょう） - 市民派無所属 府中市議会議員 結城亮](https://news.google.com/rss/articles/CBMiTkFVX3lxTE1tWmNOLS1sbjY4UVJKdTBNVHk0Uk5Md3lWLVNIcmlJRkdXRjQycW11NkVwY1laeTFhYUFhTjB3M1Q1X0ZZdjhVdDc2LVdPUQ?oc=5)
-- 2026-12-31 〔議会〕 [【府中市】パスポートの手数料が安くなりました 申請はお早めに - 選挙ドットコム](https://news.google.com/rss/articles/CBMiX0FVX3lxTE9vTGx4TFdpS01jYnpWRWdfSENyQ0RYVFNEQ0JVY1dIXzhLOXBjaEtiRnpOREMyWjJQSVVvOF9QbFRabXRrQTJPYzQxa3dmVVRJeG5iMVdZREN6N0g1am5r?oc=5)
-- 2026-12-31 〔議会〕 [【府中市】路上喫煙のルール 今年4月に範囲拡大、加熱式たばこも対象です - 選挙ドットコム](https://news.google.com/rss/articles/CBMiX0FVX3lxTE80cUYyZHJ0RGZsc2FwZ0FOWlVORlNtcGhScTlEU1BoVU4zak5qaHhyQUtsR3ZvYjdhX0JFdmJyU1NOdmJpeEpVNTExaE9ZTk9MNTlUYkJMalBWRk8wOWZr?oc=5)
-- 2026-12-31 〔議会〕 [【府中市】新年からの仕事探しに 無料で相談できる4つの窓口 - 選挙ドットコム](https://news.google.com/rss/articles/CBMiX0FVX3lxTE1yQlpFWmhod0hlRVFCYUJkYTZWNDAxaHl0MnRjSFFBTnJoeHdMaEdaVWx6NkZYekpHODlKXzdua2gyR2NTTWs5d0k4OWR0alZwQ1VRZkdzTmR6enJkcFJv?oc=5)
-- ……ほか 346 件（news/db.jsonl）
+- 2027-01-01 〔議会〕 [【府中市】2027年 府中の歳時記 くらやみ祭や、3回ある酉の市も - 選挙ドットコム](https://news.google.com/rss/articles/CBMiX0FVX3lxTE9pUUJ3RWtTMHZIdkEyaF9iVnpaQWl5NU9RdUtKR3ltOER6VUdZNEpjU2lTWXJqM095VUdLamxoSzdXSWRkenc3S3kydUhldi1ncTF0bnVrUG8tY29YVXJ3?oc=5)
+- 2027-01-01 〔議会〕 [新年のご挨拶 - 公明党](https://news.google.com/rss/articles/CBMikgFBVV95cUxNTFNYa3Q2emJsWHlxY0lNVzhWMkJ6RVgtU25XVkI5bzNRZkgzN0lfNGVuTnNqX0xKcE4wamw2dUhmN1pIbUhFeUt6eFJhVXZvSEZFNFJxWC1iVzJ6VkF1bk5QYXRCOWNuM080MnA1UUhiTFZPdUgxdFpiVVlkNWVuV3pBeDNrVXcyb29zOV9ia2lqQQ?oc=5)
+- 2027-01-01 〔議会〕 [令和8年第４回府中市議会定例会が開会しました。 - 選挙ドットコム](https://news.google.com/rss/articles/CBMiX0FVX3lxTFBTVEtUejBvUXQzUmRYMVdPY2w1TUJOMmlOLWxXdWl0T25OMVYwTFNuaDR1TExlTEkwZWlIa1BMU2VOWUhtYXdSNUxhWGdFYmhpOGFOU2I0ZkR4U2h1b0tJ?oc=5)
+- 2027-01-01 〔議会〕 [【府中市】初詣で落とし物をしたら まずする4つのことと拾ったときの届け先 - 選挙ドットコム](https://news.google.com/rss/articles/CBMiX0FVX3lxTE51SkJPcjQtTzRFX3JGQUNQeXlHdTJGaE5ERnh1ejFDU2o1OEI2a2RzanFuc2ZHbk9SYnlWRnR5TUM5NkZLSjM3Y0hoa0FYLWZqQ2s4MjhGakhESTBzb3Nr?oc=5)
+- 2027-01-01 〔議会〕 [【府中市】屋根裏から7,000枚のお札 郷土の森博物館で1月23日から特別展 - 選挙ドットコム](https://news.google.com/rss/articles/CBMiX0FVX3lxTFBTNnR1S2hqVl80c3VEc3hKbW1lc2lYRU5RM3p1ZDhXbmdCNXFwUDFLY2JpMi1oWm8zeDRxZ2FvQWlWQU5ZSEhmT0ZGODRkbGdfdHdFQVh3UVFHY0xtQUNn?oc=5) ― 美術文化・教育
+- 2027-01-01 〔議会〕 [武蔵府中青色申告会が開催している、 「小学生の税の書道展」。 - 選挙ドットコム](https://news.google.com/rss/articles/CBMiX0FVX3lxTFBpU21CaHU4cUFfazVkMFNodmwtRHhjRm1pdEVULWJiN3FhYndqdEJZTEJPU1N3MzBsZFVQSzdYZmI5cVg4VF9WUGFrNW5LMFBCRHY0ZHQ1TEpjTWY5eWww?oc=5)
+- 2027-01-01 〔議会〕 [【法人会第4支部研修会 開催報告】 - 選挙ドットコム](https://news.google.com/rss/articles/CBMiX0FVX3lxTE5rbjR4RWJ3TEJ1U0hQOVNiQXlyeFRjXzNOQXRrOTVYWGhGTU53eWxZOHFoMDVsaHV3NUxja2NnSmo4MWxLOU9yWHNDYTBRYzVWNGVXaTFFbjBXM1NiNEpR?oc=5)
+- 2027-01-01 〔議会〕 [本日から府中市役所にカフェとコンビニが営業開始。 - 選挙ドットコム](https://news.google.com/rss/articles/CBMiX0FVX3lxTE4wbkQ2N2RDOWlVQU5jMEUzckEtbk83eXR4WkJTWVZkNWo4QWVRWV8xRjJ4Y3M5WGVtU1JDVUdLZUJkOGdMTWxNQmt1bEFpNE0wS05EbjV4OXhuNVVlNGZN?oc=5)
+- 2027-01-01 〔議会〕 [府中町2丁目、餅つきに参加しました。 - 選挙ドットコム](https://news.google.com/rss/articles/CBMiX0FVX3lxTFBfU0JOaXJ4VE5yYm9TQ0pKRWdSeDJtamo1V3RrNjN4ekRhUld5WDROTzhfMUN5aUVHSmRQM1htNm5tMnRvbDlZeGRxekhrZjVGblo4UGR5ajFvaGlkb20w?oc=5) ― 広島
+- 2027-01-01 〔議会〕 [大國魂神社ではボーイスカウトの皆さんが餅つき。 - 選挙ドットコム](https://news.google.com/rss/articles/CBMiX0FVX3lxTFBaSjJsNFRqX1dUV1NJUTY1OXlTTFdBajZlSWVaRm1adTlZZnBkbTRWUEtaZ0RUOFA4OVp4SVktdC1yTXlWUmdQUDNNSmlLSUE2Z1pPY01sMlotNng0dGlv?oc=5)
+- 2027-01-01 〔議会〕 [新年ごあいさつ - 選挙ドットコム](https://news.google.com/rss/articles/CBMiX0FVX3lxTE9HdUoyNWVzZFBkdVNjeTZ1SGY5cUYwN2E3Wnk1NDVhME51S0t0LXRUZnp0YzVERWxnYnJmM1dJODZIVkhRX2FwRG1YYlN2cU52VWxFWDJ1OUs3YkRycllV?oc=5)
+- ……ほか 337 件（news/db.jsonl）
 
 ### MOA・明主様（4件）
 
@@ -185,7 +185,7 @@
 - 2026-12-19 〔MOA〕 [【受賞者一覧あり】若き感性で自由に表現！「ＭＯＡ美術館 長岡児童作品展」最高賞に四郎丸小5年の今井莉央さん - 新潟日報](https://news.google.com/rss/articles/CBMiXkFVX3lxTE1pOTJiNEtackZSX0JyZi1HUUV1cGZHQUdjQUVKSzBtQlk5YjExbVlLSElobmYwVTE5aDVoWHZlWjdLX2JJYV82TFNTN05RX1JVQk1DMV9YZkUxamVZQ1E?oc=5) ― 美術文化・教育
 - 2026-12-19 〔MOA〕 [ＭＯＡ美術館島田児童作品展 特別賞６人を表彰 - 静岡新聞DIGITAL](https://news.google.com/rss/articles/CBMiTkFVX3lxTE9JakJ5cm1BVXBOandpWS1yb1BYSHBWR3VvRFBNQU5kQk5SaWFEemhreVJjTTJ1UmJTX0YybTRJSElhcXZxM01KU2p1bmhoZw?oc=5) ― 美術文化・教育
 
-### その他（48件）
+### その他（40件）
 
 - 2027-01-01 〔国〕 [【年頭所感_日本薬剤師会】薬剤師・薬局の地域住民の健康増進への貢献「全力で支援」 - ドラビズ on-line](https://news.google.com/rss/articles/CBMiU0FVX3lxTE9tTkRzbk1oa0dUaG9Za1hXU084R0F0b0NhbGp0WEpzWUxUaWY3NXFUcXAwdDhxbjBVZ25SZFZKQjRsTG9xMHM2bC1fY0VpeUUxODNZ?oc=5)
 - 2026-12-28 〔国〕 [厚労省通知vol.1565（地域支援事業の令和9年度当初予算案） - ケアマネドットコム](https://news.google.com/rss/articles/CBMiVEFVX3lxTE9CWnBFVDN2MnVlRldCeVY3aWU5Umw5QmFlODVpc05fNnZQX25CdS1jQnFyb0Y4eXRheVBaNnladWpZekZmTUtQaFlTbE1tcjl3RVBEaw?oc=5)
@@ -212,100 +212,108 @@
 - 2026-12-24 〔国〕 [令和８年内閣府事業「つながりサポータ養成講座in新潟」開催～ ゆるやかにつながるだけで心が軽くなる - ニコニコニュース](https://news.google.com/rss/articles/CBMie0FVX3lxTE5IMnlWVlE4dzN5d2UwRzBKU2ZYTVVUeEl4TnB3Vlg4NXdZNzE4d0t0cGs4Z1NRM3pfZ2IwMUNyeUFZbW9jemVsMG93djJvYmtSN0lGbjJ1M1N3SlZsOVpRRU91bFZ5em5OeVJyekUtNXJyX2tsdmtYMHhzUQ?oc=5)
 - 2026-12-23 〔国〕 [「週6で部活」は必要か 進まない改革、保護者の出費増や送迎も課題 - 朝日新聞](https://news.google.com/rss/articles/CBMihgFBVV95cUxPYVk1dF9CeV9uM3liVkJUOGwxdVNxRjR0LW93TEFGN21melJ4U2RyMzc1anozcG1RR2FVZUVhRVBqS0lBYVI0bGJhV2swWm9BeDhVYVliRGxLN2pvS2hIenc2UjZTRjVaa040bk1INVFkdEhYUUIybG8tenNqMGZHQ0pWQkQ0dw?oc=5)
 - 2026-12-23 〔国〕 [パン作り、浴衣着付け、裁縫…部活地域展開で「家庭科ラボ」 食や手仕事伝える 兵庫・丹波市（神戸新聞NEXT） - Yahoo!ニュース](https://news.google.com/rss/articles/CBMif0FVX3lxTE5ENFhJcG1iQlNRYjh0LTZHY1EzY3I5blo2SzExMHNBRHR3Yy1MckJfcW5YOGNKVURibDdwU1NESVdDVE9KMUxYVkt6Q3lUTkF2MkRaaTFwRlNWb0FIdkhLN2pvNXlxY3RlZUJVM0Y5OGVCT3d6NVdKVWx4VHZFTFU?oc=5)
-- ……ほか 23 件（news/db.jsonl）
+- ……ほか 15 件（news/db.jsonl）
 
-### 世界情勢（1180件）
+### 世界情勢（1169件）
 
 **アジア**
-- 2027-01-01 [North Korean leader Kim Jong Un visits munitions factory: State media](https://www.straitstimes.com/asia/east-asia/north-korean-leader-kim-jong-un-visits-munitions-factory-kcna-reports)（The Straits Times）
-- 2027-01-01 [ST tests Malaysia’s digital arrival card. The verdict? It was a breeze](https://www.straitstimes.com/asia/st-tests-malaysias-digital-arrival-card-the-verdict-it-was-a-breeze)（The Straits Times）
-- 2027-01-01 [Smooth start to Malaysia Digital Arrival Card roll-out for Singaporeans but enforcement unclear](https://www.straitstimes.com/asia/smooth-start-to-malaysia-digital-arrival-card-rollout-for-singaporeans-but-enforcement-unclear)（The Straits Times）
-- 2027-01-01 [A new year, a new concert destination: Jakarta](https://www.straitstimes.com/asia/se-asia/a-new-year-a-new-concert-destination-jakarta)（The Straits Times）
-- 2027-01-01 [Will Anwar be forced to call an early election?](https://www.straitstimes.com/asia/se-asia/will-anwar-be-forced-to-call-an-early-election)（The Straits Times）
-- 2027-01-01 [Could 2027 be Kim Jong Un’s best window to meet Trump?](https://www.straitstimes.com/asia/east-asia/could-2027-be-kim-jong-uns-best-window-to-meet-trump)（The Straits Times）
-- 2027-01-01 [Will a successor to Xi emerge?](https://www.straitstimes.com/asia/east-asia/will-a-successor-to-xi-emerge)（The Straits Times）
-- 2027-01-01 [Pakistan military says 18 soldiers killed in clashes with militants in south-west](https://www.straitstimes.com/asia/south-asia/pakistan-says-45-militants-23-soldiers-killed-in-two-separate-clashes)（The Straits Times）
-- 2027-01-01 ['Neighbour wants puppet govt': Maldives President Muizzu jabs India](https://timesofindia.indiatimes.com/india/neighbour-wants-puppet-govt-maldives-president-muizzu-jabs-india/articleshow/137213439.cms)（Times of India）
-- 2027-01-01 [Avalanche buries J&amp;K village along LoC, 31 bodies recovered, 25 still missing](https://timesofindia.indiatimes.com/india/31-dead-as-december-27-avalanche-buries-gurez-village-along-loc-jk-ladakh-snow-toll-60/articleshow/137209517.cms)（Times of India）
-- 2027-01-01 [UP polls: With SP offering just 45 seats, talks may see Rahul Gandhi stepping in](https://timesofindia.indiatimes.com/india/with-sp-offering-just-45-seats-talks-may-see-rahul-gandhi-stepping-in/articleshow/137212856.cms)（Times of India）
-- 2027-01-01 [Williamson to receive knighthood, reveals he initally thought it was a scam](https://timesofindia.indiatimes.com/sports/cricket/news/kane-williamson-becomes-second-kiwi-cricketer-to-receive-knighthood-reveals-he-initally-though-it-was-a-scam/articleshow/137213606.cms)（Times of India）
-- 2027-01-01 [Trump raises tariffs on Canadian cars and auto parts to 35%, escalating trade war](https://timesofindia.indiatimes.com/business/international-business/trump-raises-tariffs-on-canadian-cars-and-auto-parts-to-35-escalating-trade-war-carney-reacts/articleshow/137213542.cms)（Times of India）
-- 2027-01-01 [75+ Happy New Year messages, greetings, wishes and quotes for 2027](https://timesofindia.indiatimes.com/etimes/trending/75-happy-new-year-messages-greetings-wishes-greetings-card-instagram-whatsapp-story-and-quotes-for-2027/articleshow/137197244.cms)（Times of India）
-- 2027-01-01 [Ohio couple lose 60-foot driveway dispute after court cites 1964 map](https://timesofindia.indiatimes.com/world/us/an-ohio-couple-bought-about-76-acres-and-went-to-court-to-stop-two-neighbouring-households-using-a-60-foot-section-of-their-driveway-a-1964-map-has-now-cost-them-the-case-and-the-neighbours-can-even-park-there/articleshow/137164883.cms)（Times of India）
-- 2027-01-01 [(2nd LD) S. Korea's monthly exports hit US$141.3 bln in Dec. on record chip sales](https://en.yna.co.kr/view/AEN20270101001452320)（Yonhap (韓国)）
-- 2027-01-01 [Seven out of 10 S. Korean Ph.D. holders in U.S. unwilling to return home: survey](https://en.yna.co.kr/view/AEN20270101001600320)（Yonhap (韓国)）
+- 2027-01-02 [Malaysian parents welcome age-verification measure, urge tighter content filtering on social media](https://www.straitstimes.com/asia/se-asia/malaysian-parents-welcome-age-verification-measure-urge-tighter-content-filtering-on-social-media)（The Straits Times）
+- 2027-01-02 [Eight new fungi found in Malaysia](https://www.straitstimes.com/asia/se-asia/eight-new-fungi-found-in-malaysia)（The Straits Times）
+- 2027-01-02 [Taiwan vice president made rare visit to Austria - senior official](https://www.straitstimes.com/asia/taiwan-vice-president-made-rare-visit-to-austria-senior-official)（The Straits Times）
+- 2027-01-02 [North Korean economy supported by Russia and China ties, but gains are uneven](https://www.straitstimes.com/asia/north-korean-economy-supported-by-russia-and-china-ties-but-gains-are-uneven)（The Straits Times）
+- 2027-01-02 [At least six killed, dozens injured in Bangladesh violence, local media says](https://www.straitstimes.com/asia/south-asia/at-least-six-killed-dozens-injured-in-bangladesh-violence-local-media-says)（The Straits Times）
+- 2027-01-02 [They were killed at sea during the Iran war. Now, their families are left waging a lonely battle](https://www.straitstimes.com/asia/south-asia/they-were-killed-at-sea-during-the-iran-war-now-their-families-are-left-waging-a-lonely-battle)（The Straits Times）
+- 2027-01-02 [Bangladesh clashes kill one in ex-PM Hasina’s home district](https://www.straitstimes.com/asia/south-asia/bangladesh-clashes-kill-one-in-ex-pm-hasinas-home-district)（The Straits Times）
+- 2027-01-02 [Indian Kashmir avalanche death toll rises to 72, with 10 missing](https://www.straitstimes.com/asia/south-asia/indian-kashmir-avalanche-death-toll-rises-to-72-with-10-missing)（The Straits Times）
+- 2027-01-02 [Iran war escalates: US &amp; Israel launch op True Alliance, target Mojtaba and IRGC sites](https://timesofindia.indiatimes.com/world/middle-east/iran-war-escalates-eisenkot-joins-us-in-fresh-strikes-supreme-leader-mojtaba-targeted-top-developments/articleshow/137236778.cms)（Times of India）
+- 2027-01-02 [Teenager rescued after 5 days buried under snow, wreckage in north Kashmir](https://timesofindia.indiatimes.com/india/teenager-rescued-after-5-days-buried-under-snow-wreckage-in-north-kashmir/articleshow/137232328.cms)（Times of India）
+- 2027-01-02 [Hasina blames Muhammad Yunus, Bangladesh PM Tarique Rahman for 'turmoil'](https://timesofindia.indiatimes.com/world/south-asia/sheikh-hasina-blames-muhammad-yunus-bangladesh-pm-tarique-rahman-for-turmoil/articleshow/137235501.cms)（Times of India）
+- 2027-01-02 [Five hospitalised after JetBlue flight carrying 141 skids off Florida runway](https://timesofindia.indiatimes.com/world/us/five-hospitalised-after-jetblue-flight-carrying-141-skids-off-florida-runway-following-landing-gear-malfunction/articleshow/137236981.cms)（Times of India）
+- 2027-01-02 ['Supreme Leader and IRGC squandered chances': Trump after fresh US strikes on Iran](https://timesofindia.indiatimes.com/world/middle-east/fresh-blasts-reported-across-iran-after-trump-warns-tehran-against-misbehaving/articleshow/137236088.cms)（Times of India）
+- 2027-01-02 [World that MS Dhoni stepped into: Business of building careers in Indian esports](https://timesofindia.indiatimes.com/sports/esports/news/jonathan-dynamo-and-the-world-that-ms-dhoni-stepped-into-the-business-of-building-careers-in-indian-esports/articleshow/137226356.cms)（Times of India）
+- 2027-01-02 [North Carolina man faces new trial over $134,748 loan secured against 150 acres](https://timesofindia.indiatimes.com/world/us/a-north-carolina-man-lent-his-late-wifes-elderly-aunt-and-uncle-134748-and-took-the-aunts-share-of-150-acres-as-security-he-later-said-they-owed-over-three-times-as-much-and-judges-have-now-ordered-a-new-trial/articleshow/137233447.cms)（Times of India）
+- 2027-01-02 [Box office hits post-pandemic low in Dec. as 'Avengers: Doomsday' falls short](https://en.yna.co.kr/view/AEN20270102000600315)（Yonhap (韓国)）
+- 2027-01-02 [(LEAD) N. Korean leader Kim visits mausoleum to honor late leaders on New Year's Day](https://en.yna.co.kr/view/AEN20270102000251315)（Yonhap (韓国)）
+- 2027-01-02 [N. Korean leader Kim visits mausoleum to honor late leaders on New Year's Day](https://en.yna.co.kr/view/AEN20270102000200315)（Yonhap (韓国)）
 - 2027-01-01 [(LEAD) S. Korea's monthly exports hit US$141.3 bln in Dec. on record chip sales](https://en.yna.co.kr/view/AEN20270101001451320)（Yonhap (韓国)）
+- 2027-01-01 [Will Anwar be forced to call an early election?](https://www.straitstimes.com/asia/se-asia/will-anwar-be-forced-to-call-an-early-election)（The Straits Times）
+- 2027-01-01 [Trump raises tariffs on Canadian cars and auto parts to 35%, escalating trade war](https://timesofindia.indiatimes.com/business/international-business/trump-raises-tariffs-on-canadian-cars-and-auto-parts-to-35-escalating-trade-war-carney-reacts/articleshow/137213542.cms)（Times of India）
+- 2027-01-01 [UP polls: With SP offering just 45 seats, talks may see Rahul Gandhi stepping in](https://timesofindia.indiatimes.com/india/with-sp-offering-just-45-seats-talks-may-see-rahul-gandhi-stepping-in/articleshow/137212856.cms)（Times of India）
+- 2027-01-01 [75+ Happy New Year messages, greetings, wishes and quotes for 2027](https://timesofindia.indiatimes.com/etimes/trending/75-happy-new-year-messages-greetings-wishes-greetings-card-instagram-whatsapp-story-and-quotes-for-2027/articleshow/137197244.cms)（Times of India）
+- 2027-01-01 [Williamson to receive knighthood, reveals he initally thought it was a scam](https://timesofindia.indiatimes.com/sports/cricket/news/kane-williamson-becomes-second-kiwi-cricketer-to-receive-knighthood-reveals-he-initally-though-it-was-a-scam/articleshow/137213606.cms)（Times of India）
 - 2027-01-01 [(LEAD) Lee vows to address economic polarization in New Year's address](https://en.yna.co.kr/view/AEN20261231007751315)（Yonhap (韓国)）
-- 2027-01-01 [S. Korea's monthly exports hit US$141.3 bln in Dec. on record chip sales](https://en.yna.co.kr/view/AEN20270101001400320)（Yonhap (韓国)）
-- 2027-01-01 [(EDITORIAL from Korea Times on Jan. 1)](https://en.yna.co.kr/view/AEN20270101001300320)（Yonhap (韓国)）
-- 2027-01-01 [(EDITORIAL from Korea Herald on Jan. 1)](https://en.yna.co.kr/view/AEN20270101001200320)（Yonhap (韓国)）
-- 2027-01-01 [(URGENT) S. Korea's monthly exports hit US$141.3 bln in Dec.](https://en.yna.co.kr/view/AEN20270101000800320)（Yonhap (韓国)）
-- 2026-12-31 [Centre constitutes delimitation commission; CEC to serve as ex officio member](https://timesofindia.indiatimes.com/india/centre-constitutes-delimitation-commission-cec-gyanesh-kumar-to-serve-as-ex-officio-member/articleshow/137180023.cms)（Times of India）
-- 2026-12-31 [Australia’s Woolworths loses $842.9 million in sales to cyberattacks, recovery underway](https://www.straitstimes.com/asia/australianz/australias-woolworths-loses-842-9-million-in-sales-to-cyberattacks-recovery-underway)（The Straits Times）
 
 **アメリカ**
-- 2027-01-01 [Inside Ukraine’s Largest Counteroffensive of the Year](https://www.nytimes.com/2026/12/31/world/europe/ukraine-counteroffensive-operation-whale.html)（New York Times World）
-- 2027-01-01 [How Tehran’s Secret Plans, and a Critical Mistake, Reshaped the Iran War](https://www.nytimes.com/2026/12/31/world/middleeast/iran-planning-israel-us-strikes-khamenei.html)（New York Times World）
+- 2027-01-02 [Lebanon Says 24 Security Officers Hurt in Hezbollah Protests](https://www.nytimes.com/2027/01/01/world/middleeast/lebanon-new-years-eve-protests.html)（New York Times World）
+- 2027-01-02 [Before Deadly Kashmir Avalanche, Villagers Warned of Danger Above Them](https://www.nytimes.com/2027/01/01/world/asia/kashmir-avalanche-india-rescue.html)（New York Times World）
+- 2027-01-02 [Israeli Strikes Kill 18 People in Gaza, Health Officials Say](https://www.nytimes.com/2027/01/01/world/middleeast/gaza-israel-strikes.html)（New York Times World）
+- 2027-01-02 [Carney Weighs Pushing Back, as Trump Escalates Trade War With Canada](https://www.nytimes.com/2027/01/01/world/americas/carney-trump-canada-tariffs.html)（New York Times World）
+- 2027-01-02 [As Conflicts Rage Globally, Pope Leo XIV Appeals for Peace](https://www.nytimes.com/2027/01/01/world/europe/pope-peace-day-homily.html)（New York Times World）
+- 2027-01-02 [The U.S. and Israel have launched new strikes against Iran](https://www.npr.org/2027/01/01/nx-s1-6099077/us-israel-strike-iran)（NPR World）
+- 2027-01-02 [Avalanches kill dozens in the Indian Himalayas](https://www.npr.org/2027/01/01/nx-s1-6097335/avalanches-kill-dozens-in-the-indian-himalayas)（NPR World）
+- 2027-01-02 [For decades, this sculptor has carved the faces of famous Georgians in huge boulders](https://www.npr.org/2027/01/01/nx-s1-6085668/for-decades-this-sculptor-has-carved-the-faces-of-famous-georgians-in-huge-boulders)（NPR World）
 - 2027-01-01 [Chancellor Friedrich Merz of Germany Delivers New Year’s Speech](https://www.nytimes.com/2026/12/31/world/europe/merz-germany-new-year-speech.html)（New York Times World）
-- 2027-01-01 [Netanyahu Refuses to Leave Israeli Prime Minister’s Home, Forcing Eisenkot to Stay at a Hotel](https://www.nytimes.com/2026/12/31/world/middleeast/netanyahu-prime-minister-apartment-eisenkot.html)（New York Times World）
 - 2027-01-01 [Iran ‘Ready for War,’ Foreign Minister Says, as Trump Considers Renewed Strikes](https://www.nytimes.com/2026/12/31/world/middleeast/iran-war-reaction-trump-us-strikes.html)（New York Times World）
+- 2027-01-01 [Inside Ukraine’s Largest Counteroffensive of the Year](https://www.nytimes.com/2026/12/31/world/europe/ukraine-counteroffensive-operation-whale.html)（New York Times World）
 - 2027-01-01 [In Greece, efforts grow to revive the craft of traditional wooden boat-building](https://www.npr.org/2026/12/31/g-s1-126659/greece-wooden-boat-building-fishing)（NPR World）
+- 2027-01-01 [Netanyahu Refuses to Leave Israeli Prime Minister’s Home, Forcing Eisenkot to Stay at a Hotel](https://www.nytimes.com/2026/12/31/world/middleeast/netanyahu-prime-minister-apartment-eisenkot.html)（New York Times World）
+- 2027-01-01 [How Tehran’s Secret Plans, and a Critical Mistake, Reshaped the Iran War](https://www.nytimes.com/2026/12/31/world/middleeast/iran-planning-israel-us-strikes-khamenei.html)（New York Times World）
+- 2027-01-01 [From Manicures to Munitions: Ukraine’s Drone Makers Find a Hidden Weapon](https://www.nytimes.com/2027/01/01/world/europe/ukraine-drones-russia-war.html)（New York Times World）
+- 2027-01-01 [Attacks Bring War Home to Saudi Arabia’s Capital, Stirring Fear and Resolve](https://www.nytimes.com/2027/01/01/world/middleeast/riyadh-saudi-arabia-houthi-attacks.html)（New York Times World）
+- 2027-01-01 [Despite U.S. Strike, Many Cubans Doubt Their Leaders Will Give In to Trump](https://www.nytimes.com/2027/01/01/world/americas/trump-us-strikes-cuba-government.html)（New York Times World）
+- 2027-01-01 [Trump weighs new attacks on Iran. And, what the world can expect for the year ahead](https://www.npr.org/2027/01/01/g-s1-162026/up-first-newsletter-trump-iran-east-potomac-park-canada-tariffs-world-changes-2027)（NPR World）
+- 2027-01-01 [Pope urges peace and salvation for world dominated by 'worship of power'](https://www.npr.org/2027/01/01/g-s1-162028/pope-new-year-message)（NPR World）
+- 2027-01-01 [The year ahead: What the world can expect in 2027](https://www.npr.org/2027/01/01/nx-s1-6097248/year-ahead-world-2027)（NPR World）
 - 2026-12-31 [FlyDubai Pilot Faces Trial on Terrorism Charges for Attack in Flight to Tel Aviv](https://www.nytimes.com/2026/12/30/world/middleeast/flydubai-pilot-israel-terrorism-charges.html)（New York Times World）
 - 2026-12-31 [Russian Missiles Pound Kyiv and Ukrainian Cities Hours Before Truce](https://www.nytimes.com/2026/12/30/world/europe/ukraine-russia-strikes-kyiv-cease-fire.html)（New York Times World）
-- 2026-12-31 [Turkey, Seeking U.S. Stealth Jets, Says It Rid Itself of Russian Missiles](https://www.nytimes.com/2026/12/30/world/europe/turkey-russia-missiles-f-35.html)（New York Times World）
-- 2026-12-31 [Greetings from Iraq's central marshes, where water is returning after drought](https://www.npr.org/2026/12/30/g-s1-160759/iraq-marshes-drought)（NPR World）
-- 2026-12-31 [A Cyberattack on Ecuador Raises Fears of a Turbulent Future of Hacks](https://www.nytimes.com/2026/12/30/world/americas/ecuador-cyberattack.html)（New York Times World）
-- 2026-12-31 [After U.S. Strike on Cuba, Kim Jong-un Vows North Korea Will Deploy More Long-Range Missiles](https://www.nytimes.com/2026/12/29/world/asia/north-korea-missiles-trump-cuba.html)（New York Times World）
-- 2026-12-31 [Cuba’s Leaders Say They Are Ready for a Fight After U.S. Strikes on Havana](https://www.nytimes.com/2026/12/31/world/americas/cuba-fight-us-trump.html)（New York Times World）
-- 2026-12-31 [Wildfire Was Rare in Highland Scotland. Now It’s Charred, and Scared.](https://www.nytimes.com/2026/12/31/world/europe/wildfire-climate-change-scotland-cairngorms.html)（New York Times World）
-- 2026-12-31 [Tour Bus Crash in Turkey Kills at Least 23](https://www.nytimes.com/2026/12/31/world/europe/turkey-bus-crash.html)（New York Times World）
 - 2026-12-31 [California storm disrupts New Year's plans. And, missed chances to investigate Epstein](https://www.npr.org/2026/12/31/g-s1-161838/up-first-newsletter-ukraine-russia-california-storm-jeffrey-epstein-google-hacker)（NPR World）
 - 2026-12-31 [India minister says at least 65 people have been killed in an avalanche in Himalayan Kashmir](https://www.npr.org/2026/12/31/nx-s1-6097252/india-65-people-killed-avalanche-himalayan-kashmir)（NPR World）
-- 2026-12-31 [Russia and Ukraine enter 2-day New Year ceasefire, set to swap more prisoners](https://www.npr.org/2026/12/31/g-s1-161835/russia-ukraine-ceasefire)（NPR World）
-- 2026-12-30 [How a Far-Right President in France Would Deliver a New Kind of Shock to Europe](https://www.nytimes.com/2026/12/30/world/europe/france-europe-le-pen-eu.html)（New York Times World）
-- 2026-12-30 [Historian shares what Cubans want for the island's future](https://www.npr.org/2026/12/30/nx-s1-6095349/historian-shares-what-cubans-want-for-the-islands-future)（NPR World）
-- 2026-12-30 [UN Condemns U.S. Strikes while Miami cheers](https://www.npr.org/2026/12/29/nx-s1-6094504/un-condemns-u-s-strikes-while-miami-cheers)（NPR World）
-- 2026-12-30 [Five moments that defined the U.S.-Cuba relationship](https://www.npr.org/2026/12/30/g-s1-161498/five-moments-that-defined-the-u-s-cuba-relationship)（NPR World）
-- 2026-12-30 [Life goes on in Havana the day after](https://www.npr.org/sections/the-picture-show/2026/12/29/g-s1-161590/life-havana-day-after-cuba-us-strikes)（NPR World）
-- 2026-12-30 [8,000-year-old cave art under threat from mining boom in Turkey](https://www.npr.org/2026/12/29/nx-s1-6090087/turkey-cave-paintings-mining-art)（NPR World）
-- 2026-12-30 [Hezbollah Rebuilt With Aid of Ousted Assad’s Regime’s Arms in Syria](https://www.nytimes.com/2026/12/29/world/middleeast/hezbollah-rebuilding-syria.html)（New York Times World）
+- 2026-12-31 [Turkey, Seeking U.S. Stealth Jets, Says It Rid Itself of Russian Missiles](https://www.nytimes.com/2026/12/30/world/europe/turkey-russia-missiles-f-35.html)（New York Times World）
 
 **中国**
-- 2027-01-01 [The future of AI is in China, says computational psychologist Michal Kosinski](https://www.scmp.com/news/china/science/article/3379912/future-ai-china-says-computational-psychologist-michal-kosinski)（South China Morning Post China）
+- 2027-01-02 [16.6 degrees Celsius on Antarctica: Ben Horton’s alarming return to the coldest continent](https://www.scmp.com/news/china/science/article/3380038/166-degrees-celsius-antarctica-ben-hortons-alarming-return-coldest-continent)（South China Morning Post China）
 - 2027-01-01 [Trump signs car ban, Nasa space bill targeting China, as Beijing condemns move](https://www.scmp.com/news/us/economy-trade-business/article/3380000/trump-signs-two-key-bills-targeting-china-beijing-condemns-move)（South China Morning Post China）
 - 2027-01-01 [5 years on, Chinese graduate’s killing in Chicago still unresolved: ‘I often dream of him’](https://www.scmp.com/news/us/article/3379999/i-often-dream-him-5-years-chinese-graduates-killing-chicago-still-unresolved)（South China Morning Post China）
+- 2027-01-01 [The future of AI is in China, says computational psychologist Michal Kosinski](https://www.scmp.com/news/china/science/article/3379912/future-ai-china-says-computational-psychologist-michal-kosinski)（South China Morning Post China）
+- 2027-01-01 [Why Donald Trump’s White House revolving door is expected to keep on spinning](https://www.scmp.com/news/china/diplomacy/article/3380036/why-donald-trumps-white-house-revolving-door-expected-keep-spinning)（South China Morning Post China）
+- 2027-01-01 [ICE detainee speaks, Jacky Liang funeral, Labubu under fire: 7 US-China relations reads](https://www.scmp.com/news/china/diplomacy/article/3379472/ice-detainee-speaks-jacky-liang-funeral-labubu-under-fire-7-us-china-relations-reads)（South China Morning Post China）
+- 2027-01-01 [Corruption could ‘lead to the downfall of the party’, Chinese leader Xi Jinping warns](https://www.scmp.com/news/china/politics/article/3380086/corruption-could-lead-downfall-party-chinese-leader-xi-jinping-warns)（South China Morning Post China）
+- 2027-01-01 [China to keep up energy aid to Cuba in aftermath of US air strikes](https://www.scmp.com/news/china/diplomacy/article/3380078/china-keep-energy-aid-cuba-aftermath-us-air-strikes)（South China Morning Post China）
+- 2027-01-01 [How the US Porcupine Act will fast-track Taiwan arms sales and allied transfers](https://www.scmp.com/news/china/diplomacy/article/3380031/how-us-porcupine-act-will-fast-track-taiwan-arms-sales-and-allied-transfers)（South China Morning Post China）
+- 2027-01-01 [Why China’s air force has turned to Russia to ease its tanker shortage](https://www.scmp.com/news/china/military/article/3380035/why-chinas-air-force-has-turned-russia-ease-its-tanker-shortage)（South China Morning Post China）
+- 2027-01-01 [Death of doctor arrested over ‘poison’ liquor post revives rule-of-law debate in China](https://www.scmp.com/news/china/politics/article/3380027/death-doctor-arrested-over-poison-liquor-post-revives-rule-law-debate-china)（South China Morning Post China）
 - 2026-12-31 [US companies and 3 countries were main winners from Iran war, Chinese analysis says](https://www.scmp.com/news/china/diplomacy/article/3379826/us-companies-and-3-countries-were-main-winners-iran-war-chinese-analysis-says)（South China Morning Post China）
-- 2026-12-31 [How China hawk Mike Waltz’s new role as Trump mouthpiece is set to clip his wings](https://www.scmp.com/news/china/diplomacy/article/3379827/how-china-hawk-mike-waltzs-new-role-trump-mouthpiece-set-clip-his-wings)（South China Morning Post China）
-- 2026-12-31 [China and EU can cooperate on clean tech – in Africa on African terms](https://www.scmp.com/opinion/world-opinion/article/3379706/china-and-eu-can-cooperate-clean-tech-africa-african-terms)（South China Morning Post China）
-- 2026-12-31 [What do the US military’s 2026 advances mean for its arms race with China?](https://www.scmp.com/news/china/military/article/3379954/what-do-us-militarys-2026-advances-mean-its-arms-race-china)（South China Morning Post China）
 - 2026-12-31 [In New Year’s speech, Xi focuses China on key Communist Party congress](https://www.scmp.com/news/china/politics/article/3379986/new-years-speech-xi-focuses-china-key-communist-party-congress)（South China Morning Post China）
+- 2026-12-31 [What do the US military’s 2026 advances mean for its arms race with China?](https://www.scmp.com/news/china/military/article/3379954/what-do-us-militarys-2026-advances-mean-its-arms-race-china)（South China Morning Post China）
+- 2026-12-31 [2026 – China’s year of intensive, strategic major-power diplomacy](https://www.scmp.com/news/china/diplomacy/article/3379966/2026-chinas-year-intensive-strategic-major-power-diplomacy)（South China Morning Post China）
+- 2026-12-31 [How China hawk Mike Waltz’s new role as Trump mouthpiece is set to clip his wings](https://www.scmp.com/news/china/diplomacy/article/3379827/how-china-hawk-mike-waltzs-new-role-trump-mouthpiece-set-clip-his-wings)（South China Morning Post China）
 - 2026-12-31 [PLA activity around Taiwan dropped in 2026. Will the trend continue in the new year?](https://www.scmp.com/news/china/military/article/3379965/pla-activity-around-taiwan-dropped-2026-will-trend-continue-new-year)（South China Morning Post China）
 - 2026-12-31 [Trump’s repeated Taiwan assertions stoke island’s concerns over US defence: analysts](https://www.scmp.com/news/china/military/article/3379969/trumps-repeated-taiwan-assertions-stoke-islands-concerns-over-us-defence-analysts)（South China Morning Post China）
-- 2026-12-31 [2026 – China’s year of intensive, strategic major-power diplomacy](https://www.scmp.com/news/china/diplomacy/article/3379966/2026-chinas-year-intensive-strategic-major-power-diplomacy)（South China Morning Post China）
+- 2026-12-31 [China and EU can cooperate on clean tech – in Africa on African terms](https://www.scmp.com/opinion/world-opinion/article/3379706/china-and-eu-can-cooperate-clean-tech-africa-african-terms)（South China Morning Post China）
 - 2026-12-30 [Air China’s Cuba flight will not take off after all following US strikes on Havana](https://www.scmp.com/news/china/diplomacy/article/3379728/air-chinas-cuba-flight-will-not-take-after-all-following-us-strikes-havana)（South China Morning Post China）
 - 2026-12-30 [China’s military build-up raises crisis risk with US and allies, Pentagon warns](https://www.scmp.com/news/us/diplomacy/article/3379738/chinas-military-build-raises-crisis-risk-us-and-allies-pentagon-warns)（South China Morning Post China）
 - 2026-12-30 [Touchdown in Antarctica for China’s Y-12E fixed-wing transport aircraft](https://www.scmp.com/news/china/science/article/3379828/touchdown-antarctica-chinas-y-12e-fixed-wing-transport-aircraft)（South China Morning Post China）
 - 2026-12-30 [China’s ‘super X-ray machine’; experts combine 10,000 laser beams: 7 science highlights](https://www.scmp.com/news/china/science/article/3379793/chinas-super-x-ray-machine-experts-combine-10000-laser-beams-7-science-highlights)（South China Morning Post China）
 - 2026-12-30 [US Congress talked tough on China but passed few bills](https://www.scmp.com/news/us/diplomacy/article/3379735/us-congress-talked-tough-china-passed-few-bills)（South China Morning Post China）
 - 2026-12-30 [China and Japan locked in stand-off over Osaka, Chongqing consular appointments](https://www.scmp.com/news/china/diplomacy/article/3379843/china-and-japan-locked-stand-over-osaka-chongqing-consular-appointments)（South China Morning Post China）
-- 2026-12-30 [US and China clash at UN Security Council over strikes on Cuba](https://www.scmp.com/news/world/united-states-canada/article/3379725/world-powers-urge-us-halt-cuba-strikes-emergency-un-security-council-session)（South China Morning Post China）
-- 2026-12-30 [Stranded and stockpiling: how Chinese in Cuba are coping after the US strikes](https://www.scmp.com/news/china/diplomacy/article/3379799/stranded-and-stockpiling-how-chinese-cuba-are-coping-after-us-strikes)（South China Morning Post China）
-- 2026-12-30 [Young Chinese officials warned to put party and country ahead of career ambitions](https://www.scmp.com/news/china/politics/article/3379667/young-chinese-officials-warned-put-party-and-country-ahead-career-ambitions)（South China Morning Post China）
-- 2026-12-30 [Musk, Zuckerberg, Altman and others to face US Congress AI hearing](https://www.scmp.com/news/us/economy-trade-business/article/3379733/musk-zuckerberg-altman-and-others-face-us-congress-ai-hearing)（South China Morning Post China）
-- 2026-12-30 [From tourism to ‘Chinamaxxing’, is this a very Chinese time for soft power?](https://www.scmp.com/news/china/politics/article/3379789/tourism-chinamaxxing-very-chinese-time-soft-power)（South China Morning Post China）
-- 2026-12-29 [‘More powerful than rare earths’: China has plenty of ways to hit back at the US](https://www.scmp.com/news/china/diplomacy/article/3379655/more-powerful-rare-earths-china-has-plenty-ways-hit-back-us)（South China Morning Post China）
-- 2026-12-29 [Did China’s mineral dominance play a role in Trump’s Cuba strikes?](https://www.scmp.com/news/us/article/3379604/did-chinas-mineral-dominance-play-role-trumps-cuba-strikes)（South China Morning Post China）
-- 2026-12-29 [US strikes could leave Cuba leaning on China, but Beijing unlikely to take up arms](https://www.scmp.com/news/china/diplomacy/article/3379692/us-strikes-could-leave-cuba-leaning-china-beijing-unlikely-take-arms)（South China Morning Post China）
 
 **中東**
-- 2027-01-01 [Betting on the Cuba strike: What we know](https://www.aljazeera.com/news/2027/1/1/betting-on-the-cuba-strike-what-we-know?traffic_source=rss)（Al Jazeera）
-- 2027-01-01 [Kenya aid cuts deepen refugee hunger](https://www.aljazeera.com/news/2027/1/1/kenya-aid-cuts-deepen-refugee-hunger?traffic_source=rss)（Al Jazeera）
+- 2027-01-02 [US Media reports Israel tried to assassinate Iran’s Supreme Leader](https://www.aljazeera.com/video/newsfeed/2027/1/2/us-media-reports-israel-tried-to-assassinate-irans-supreme-leader?traffic_source=rss)（Al Jazeera）
+- 2027-01-02 [Iran fires missiles at Israel in retaliation to US-Israeli strikes](https://www.aljazeera.com/video/newsfeed/2027/1/2/iran-fires-missiles-at-israel-in-retaliation-to-us-israeli-strikes?traffic_source=rss)（Al Jazeera）
+- 2027-01-02 [California hit by flash floods on New Year’s Day](https://www.aljazeera.com/video/newsfeed/2027/1/2/california-hit-by-flash-floods-on-new-years-day?traffic_source=rss)（Al Jazeera）
+- 2027-01-02 [Uganda’s Mount Elgon families fight to keep their land](https://www.aljazeera.com/news/2027/1/2/ugandas-mount-elgon-families-fight-to-keep-their-land?traffic_source=rss)（Al Jazeera）
+- 2027-01-02 [Explosions reported in Tel Aviv and Jerusalem](https://www.aljazeera.com/video/newsfeed/2027/1/2/explosions-reported-in-tel-aviv-and-jerusalem?traffic_source=rss)（Al Jazeera）
+- 2027-01-02 [Iran war live: US, Israel launch air strikes as blasts rock Iran](https://www.aljazeera.com/news/liveblog/2027/1/2/iran-war-live-us-israel-launch-fresh-air-strikes-as-blasts-rock-iran?traffic_source=rss)（Al Jazeera）
+- 2027-01-02 [Trump says US and Israel have resumed strikes on Iran](https://www.aljazeera.com/video/newsfeed/2027/1/1/trump-says-us-and-israel-have-resumed-strikes-on-iran?traffic_source=rss)（Al Jazeera）
+- 2027-01-02 [Missile alerts issued across Ukraine after New Year ceasefire ends](https://www.aljazeera.com/news/2027/1/1/missile-alerts-issued-across-ukraine-after-new-year-ceasefire-ends?traffic_source=rss)（Al Jazeera）
 - 2027-01-01 [US raises tariffs on Canadian autos from 25 to 35 percent](https://www.aljazeera.com/news/2027/1/1/us-raises-tariffs-on-canadian-autos-from-25-to-35-percent?traffic_source=rss)（Al Jazeera）
-- 2027-01-01 [Iranian foreign minister says Tehran ‘ready for war’ as US mulls next steps](https://www.aljazeera.com/news/2027/1/1/iranian-foreign-minister-says-tehran-ready-for-war-as-us-mulls-next-steps?traffic_source=rss)（Al Jazeera）
+- 2027-01-01 [Betting on the Cuba strike: What we know](https://www.aljazeera.com/news/2027/1/1/betting-on-the-cuba-strike-what-we-know?traffic_source=rss)（Al Jazeera）
 - 2027-01-01 [Danes brave icy North Sea for New Year’s Eve swim](https://www.aljazeera.com/video/newsfeed/2027/1/1/danes-brave-icy-north-sea-for-new-years-eve-swim?traffic_source=rss)（Al Jazeera）
+- 2027-01-01 [Kenya aid cuts deepen refugee hunger](https://www.aljazeera.com/news/2027/1/1/kenya-aid-cuts-deepen-refugee-hunger?traffic_source=rss)（Al Jazeera）
 - 2027-01-01 [Iran war live: Tehran warns of ‘immediate’ response as Trump mulls strikes](https://www.aljazeera.com/news/liveblog/2027/1/1/iran-war-live-tehran-warns-of-immediate-response-as-trump-mulls-strikes?traffic_source=rss)（Al Jazeera）
-- 2027-01-01 [China’s Xi urges Taiwanese to support ‘reunification’ in New Year address](https://www.aljazeera.com/news/2026/12/31/chinas-xi-urges-taiwanese-to-support-reunification-in-new-year-address?traffic_source=rss)（Al Jazeera）
 - 2027-01-01 [DR Congo, rebel alliance announce ‘humanitarian pause’ in fighting](https://www.aljazeera.com/news/2026/12/31/dr-congo-rebel-alliance-announce-humanitarian-pause-in-fighting?traffic_source=rss)（Al Jazeera）
+- 2027-01-01 [Iranian foreign minister says Tehran ‘ready for war’ as US mulls next steps](https://www.aljazeera.com/news/2027/1/1/iranian-foreign-minister-says-tehran-ready-for-war-as-us-mulls-next-steps?traffic_source=rss)（Al Jazeera）
+- 2027-01-01 [China’s Xi urges Taiwanese to support ‘reunification’ in New Year address](https://www.aljazeera.com/news/2026/12/31/chinas-xi-urges-taiwanese-to-support-reunification-in-new-year-address?traffic_source=rss)（Al Jazeera）
 - 2026-12-31 [UN calls for ‘urgent action’ over Cuba opposition leader’s detention](https://www.aljazeera.com/news/2026/12/31/un-calls-for-urgent-action-over-cuba-opposition-leaders-detention?traffic_source=rss)（Al Jazeera）
 - 2026-12-31 [Al Jazeera cameraman killed in drone strike on hotel in eastern Sudan](https://www.aljazeera.com/news/2026/12/31/al-jazeera-cameraman-killed-in-drone-strike-on-hotel-in-eastern-sudan?traffic_source=rss)（Al Jazeera）
 - 2026-12-31 [Israeli president condemns racism after attacks on Palestinian citizens](https://www.aljazeera.com/news/2026/12/30/israeli-president-condemns-racism-after-attacks-on-palestinian-citizens?traffic_source=rss)（Al Jazeera）
@@ -315,38 +323,30 @@
 - 2026-12-31 [Hong Kong lights up skies with its largest-ever drone show](https://www.aljazeera.com/video/newsfeed/2026/12/31/hong-kong-lights-up-skies-with-its-largest-ever-drone-show?traffic_source=rss)（Al Jazeera）
 - 2026-12-31 [Israeli drone strikes Syrian passenger bus in north Lebanon](https://www.aljazeera.com/video/newsfeed/2026/12/31/aje-onl-nf_israeli-drone-strikes-syrian-bus-in-north-lebanon-301226?traffic_source=rss)（Al Jazeera）
 - 2026-12-30 [Muslims in German town to lose prayer space after AfD resolution](https://www.aljazeera.com/news/2026/12/30/muslims-in-german-town-to-lose-prayer-space-after-afd-resolution?traffic_source=rss)（Al Jazeera）
-- 2026-12-30 [Astronauts complete spacewalk to repair ISS cooling system](https://www.aljazeera.com/video/newsfeed/2026/12/29/astronauts-complete-spacewalk-to-repair-iss-cooling-system?traffic_source=rss)（Al Jazeera）
-- 2026-12-30 [‘Keeps hope alive’: A year of seeking accountability for US foreign policy](https://www.aljazeera.com/news/2026/12/30/keeps-hope-alive-a-year-of-seeking-accountability-for-us-foreign-policy?traffic_source=rss)（Al Jazeera）
-- 2026-12-30 [Manchester City draw at Everton to stumble in Premier League title race](https://www.aljazeera.com/sports/2026/12/29/man-city-stumble-in-everton-stalemate-brighton-held-by-spurs?traffic_source=rss)（Al Jazeera）
-- 2026-12-30 [US arrests businessman with alleged ties to Venezuela’s Nicolas Maduro](https://www.aljazeera.com/news/2026/12/30/us-arrests-businessman-with-alleged-ties-to-venezuelas-nicolas-maduro?traffic_source=rss)（Al Jazeera）
-- 2026-12-30 [Mahamid Arabs fleeing Niger raise tensions along Nigeria border](https://www.aljazeera.com/news/2026/12/30/mahamid-arabs-fleeing-niger-raise-tensions-along-nigeria-border?traffic_source=rss)（Al Jazeera）
-- 2026-12-30 [Iran war live: Trump says Tehran ‘desperate’ for deal; Yemen fighting rages](https://www.aljazeera.com/news/liveblog/2026/12/30/iran-war-live-trump-says-tehran-desperate-for-deal-yemen-fighting-rages?traffic_source=rss)（Al Jazeera）
-- 2026-12-30 [What roles did Marco Rubio and Pete Hegseth play in US strikes on Cuba?](https://www.aljazeera.com/news/2026/12/29/what-roles-did-marco-rubio-and-pete-hegseth-play-in-us-strikes-on-cuba?traffic_source=rss)（Al Jazeera）
-- 2026-12-29 [Thousands flee Sudan border fighting as Ethiopia tensions rise](https://www.aljazeera.com/news/2026/12/29/thousands-flee-sudan-border-fighting-as-ethiopia-tensions-rise?traffic_source=rss)（Al Jazeera）
 
 **欧州・世界**
-- 2027-01-01 [At least 60 dead after avalanche buries Kashmir village](https://www.bbc.co.uk/news/articles/cw0778394981o?at_medium=RSS&at_campaign=rss)（BBC World）
-- 2027-01-01 [Trump raises US auto tariffs on Canada in trade war escalation](https://www.bbc.co.uk/news/articles/cxr556j571y1o?at_medium=RSS&at_campaign=rss)（BBC World）
-- 2027-01-01 ['The toughest year for Cubans' - BBC reports from Havana](https://www.bbc.co.uk/news/videos/crx22yjz8q5eo?at_medium=RSS&at_campaign=rss)（BBC World）
-- 2027-01-01 [Trump says US working to get stranded Americans out of Cuba](https://www.bbc.co.uk/news/articles/c6d99l5721g3o?at_medium=RSS&at_campaign=rss)（BBC World）
-- 2027-01-01 [Actor Kiefer Sutherland facing charges in alleged assault on Uber driver](https://www.bbc.co.uk/news/articles/cmwyynz2qyvlo?at_medium=RSS&at_campaign=rss)（BBC World）
-- 2027-01-01 [Russia and Ukraine exchange more prisoners as new year ceasefire holds despite claims of violations](https://www.bbc.co.uk/news/articles/ckz66dxqwvqyo?at_medium=RSS&at_campaign=rss)（BBC World）
-- 2027-01-01 [Actor sues over Grand Theft Auto 6 character's resemblance to him](https://www.bbc.co.uk/news/articles/cj3vv9nvnk5go?at_medium=RSS&at_campaign=rss)（BBC World）
-- 2027-01-01 [Trump seeks use of 1950s anti-communist law to target supporters of Cuban government](https://www.theguardian.com/us-news/2026/dec/31/trump-cuba-communist-law)（The Guardian World）
-- 2027-01-01 [Trump raises tariffs on Canadian cars and auto parts to 35%, reigniting trade war](https://www.theguardian.com/world/2026/dec/31/trump-raises-tariffs-canadian-cars-auto-parts)（The Guardian World）
-- 2027-01-01 [Pakistan: Dozens killed as Baloch rebels target army post](https://www.dw.com/en/pakistan-dozens-killed-as-baloch-rebels-target-army-post/a-80327640?maca=en-rss-en-all-1573-rdf)（DW (Deutsche Welle)）
+- 2027-01-02 [Kashmir villagers tell BBC they dug for avalanche survivors for days](https://www.bbc.co.uk/news/articles/cmx22q790zl6o?at_medium=RSS&at_campaign=rss)（BBC World）
+- 2027-01-02 [Inside Havana shipyard targeted by US strikes](https://www.bbc.co.uk/news/videos/c6pww7z5782ko?at_medium=RSS&at_campaign=rss)（BBC World）
+- 2027-01-02 [Cuba says drones targeted in US strikes were for 'defensive' use](https://www.bbc.co.uk/news/articles/c94ggked2rzjo?at_medium=RSS&at_campaign=rss)（BBC World）
+- 2027-01-02 [Israeli attacks kill 20 Palestinians in Gaza, medics and witnesses say](https://www.bbc.co.uk/news/articles/cmzxx0gyj8k0o?at_medium=RSS&at_campaign=rss)（BBC World）
+- 2027-01-02 ['Every step we take is a victory': One year on from deadly Swiss ski resort fire](https://www.bbc.co.uk/news/articles/cmy44k8v3pk1o?at_medium=RSS&at_campaign=rss)（BBC World）
+- 2027-01-02 [Burnham urged alternative to Iran strikes in Trump call, No 10 says](https://www.bbc.co.uk/news/articles/cv4gg681zw37o?at_medium=RSS&at_campaign=rss)（BBC World）
+- 2027-01-02 [Truck explosion in New York City injures eight people](https://www.bbc.co.uk/news/articles/ck3008qlzrg3o?at_medium=RSS&at_campaign=rss)（BBC World）
+- 2027-01-02 [DR Congo agrees one-month ‘humanitarian’ ceasefire with rebel groups](https://www.theguardian.com/world/2027/jan/01/dr-congo-ceasefire-rebel-groups)（The Guardian World）
+- 2027-01-02 [US, Israel launch new strikes on Iran](https://www.dw.com/en/us-israel-launch-new-strikes-on-iran/live-80333504?maca=en-rss-en-all-1573-rdf)（DW (Deutsche Welle)）
+- 2027-01-02 [US, Israel launch strikes on Iran, Trump and Israeli military say](https://www.dw.com/en/us-israel-launch-strikes-on-iran-trump-and-israeli-military-say/a-80333203?maca=en-rss-en-all-1573-rdf)（DW (Deutsche Welle)）
+- 2027-01-02 [Severe storm washes out New Year celebrations across California](https://www.dw.com/en/severe-storm-washes-out-new-year-celebrations-across-california/a-80333176?maca=en-rss-en-all-1573-rdf)（DW (Deutsche Welle)）
+- 2027-01-02 [Cuba marks revolution anniversary amid questions over US strikes](https://www.dw.com/en/cuba-marks-revolution-anniversary-amid-questions-over-us-strikes/a-80332345?maca=en-rss-en-all-1573-rdf)（DW (Deutsche Welle)）
+- 2027-01-02 [Storm Eric disrupts New Year travel, cuts power across France](https://www.dw.com/en/storm-eric-disrupts-new-year-travel-cuts-power-across-france/a-80332519?maca=en-rss-en-all-1573-rdf)（DW (Deutsche Welle)）
+- 2027-01-02 [Murder of 9-year-old Roma girl shocks Hungary](https://www.dw.com/en/murder-of-9-year-old-roma-girl-shocks-hungary/a-80332706?maca=en-rss-en-all-1573-rdf)（DW (Deutsche Welle)）
+- 2027-01-02 [UN peacekeepers begin withdrawal from Lebanon amid security tensions](https://www.dw.com/en/un-peacekeepers-begin-withdrawal-from-lebanon-amid-security-tensions/a-80332302?maca=en-rss-en-all-1573-rdf)（DW (Deutsche Welle)）
+- 2027-01-02 [Pope Leo calls for peace and salvation in New Year's message](https://www.dw.com/en/pope-leo-calls-for-peace-and-salvation-in-new-year-s-message/a-80332013?maca=en-rss-en-all-1573-rdf)（DW (Deutsche Welle)）
+- 2027-01-02 [Russia, Ukraine accuse each other of violations as fragile New Year ceasefire ends](https://www.france24.com/en/europe/20270101-russia-ukraine-accuse-each-other-violations-fragile-new-year-ceasefire-ends)（© Tetiana Dzhafarova, AFP）
+- 2027-01-02 [DR Congo and rebel alliance agree to month-long ceasefire](https://www.france24.com/en/tv-shows/eye-on-africa/20270101-dr-congo-and-rebel-alliance-agree-to-month-long-ceasefire)（France 24）
+- 2027-01-02 [At least 72 dead in Indian Kashmir after Himalayan avalanche goes undetected for days](https://www.france24.com/en/asia-pacific/20270101-at-least-72-dead-in-indian-kashmir-after-himalayan-avalanche-goes-undetected-for-days)（© Indian Air Force via AFP）
+- 2027-01-02 [Russia, Ukraine accuse each other of ceasefire violations](https://www.france24.com/en/russia-ukraine-accuse-each-other-of-ceasefire-violations)（France 24）
+- 2027-01-02 [Uk enforces "smoke-free generation" law](https://www.france24.com/en/uk-enforces-smoke-free-generation-law)（France 24）
+- 2027-01-02 [Macron delivers his final New Year's address ahead of departure this spring](https://www.france24.com/en/macron-delivers-his-final-new-year-s-address-ahead-of-departure-this-spring)（France 24）
+- 2027-01-02 [Survivors, bereaved mark anniversary of deadly Crans-Montana bar fire](https://www.france24.com/en/survivors-bereaved-mark-anniversary-of-deadly-crans-montana-bar-fire)（France 24）
+- 2027-01-02 [Trump escalates trade war with Canada over vehicle tariffs](https://www.france24.com/en/trump-escalates-trade-war-with-canada-over-vehicle-tariffs)（France 24）
 - 2027-01-01 [India's space start-ups struggle to lift off commercially](https://www.dw.com/en/india-s-space-start-ups-struggle-to-lift-off-commercially/a-80325929?maca=en-rss-en-all-1573-rdf)（DW (Deutsche Welle)）
-- 2027-01-01 [US: Trump signs aviation safety bill after deadly midair collision](https://www.dw.com/en/us-trump-signs-aviation-safety-bill-after-deadly-midair-collision/a-80327175?maca=en-rss-en-all-1573-rdf)（DW (Deutsche Welle)）
-- 2027-01-01 [After US airstrikes, an uneasy calm in Havana](https://www.dw.com/en/after-us-airstrikes-an-uneasy-calm-in-havana/a-80325266?maca=en-rss-en-all-1573-rdf)（DW (Deutsche Welle)）
-- 2027-01-01 [Russia and Ukraine swap hundreds more prisoners on first day of New Year ceasefire](https://www.france24.com/en/europe/20261231-russia-and-ukraine-swap-hundreds-more-prisoners-on-first-day-of-new-year-ceasefire)（© Serhii Okunev, Reuters）
-- 2027-01-01 [Cuba calls for 'respectful' dialogue with US, deploys anti-aircraft guns in Havana](https://www.france24.com/en/americas/20261231-cuba-calls-for-respectful-dialogue-with-us-deploys-anti-aircraft-guns-in-havana)（© Yamil Lage, AFP）
-- 2027-01-01 [🔴 Follow live: Macron delivers his final New Year's speech as French president](https://www.france24.com/en/france/20261231-macron-expected-to-address-major-challenges-ahead-in-final-new-year-s-speech)（France 24）
-- 2027-01-01 [France takes down ID and passport website as a precaution after hacks](https://www.france24.com/en/france/20261231-france-takes-down-id-and-passport-website-after-latest-data-breach)（© Guillaume Saligot, AFP file photo）
-- 2027-01-01 [Indian Kashmir: Protesters demand evacuation after avalanche kills 65](https://www.france24.com/en/video/20261231-indian-kashmir-protester-demand-evacuation-after-avalanche-kills-65)（France 24）
-- 2027-01-01 [Why Putin finally admitted that a Russian cruise missile entered NATO territory](https://www.france24.com/en/europe/20261231-why-putin-finally-admitted-that-a-russian-cruise-missile-entered-nato-territory)（© France Médias Monde Graphic Studio）
-- 2027-01-01 [From the capture of Maduro to French students protests: The events that defined 2026](https://www.france24.com/en/video/20261231-from-the-capture-of-maduro-to-french-students-protests-the-events-that-defined-2026)（France 24）
-- 2027-01-01 [Madagascar: Children with autism left without adequate support](https://www.france24.com/en/video/20261231-madagascar-children-with-autism-left-without-adequate-support)（France 24）
-- 2026-12-31 [A look back at those we lost in 2026, from Dolly Parton to Jesse Jackson and Clint Eastwood](https://www.france24.com/en/culture/20261230-look-back-at-those-we-lost-in-2026-from-dolly-parton-to-jesse-jackson-and-clint-eastwood)（© FRANCE 24）
-- 2026-12-31 [Global temperatures rise again as record-breaking El Niño wreaks havoc](https://www.theguardian.com/environment/2026/dec/30/temperatures-rise-again-el-nino-wreaks-havoc-pacific)（The Guardian World）
-- 2026-12-31 [Largest Russia-Ukraine POW swap since start of war enters final stage](https://www.france24.com/en/video/20261230-largest-russia-ukraine-pow-swap-since-start-of-war-enters-final-stage)（France 24）
-- 2026-12-31 [Israel strikes northern Lebanon over alleged Hezbollah weapons](https://www.dw.com/en/israel-strikes-northern-lebanon-over-alleged-hezbollah-weapons/a-80322804?maca=en-rss-en-all-1573-rdf)（DW (Deutsche Welle)）
